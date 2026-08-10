@@ -1,0 +1,6324 @@
+{
+ "updated_at": "2026-08-10T18:49:36+00:00",
+ "source": "https://www.poewiki.net/wiki/List_of_passive_skill_anointments",
+ "oils": [
+  {
+   "name": "Clear Oil",
+   "rank": 1
+  },
+  {
+   "name": "Sepia Oil",
+   "rank": 2
+  },
+  {
+   "name": "Amber Oil",
+   "rank": 3
+  },
+  {
+   "name": "Verdant Oil",
+   "rank": 4
+  },
+  {
+   "name": "Teal Oil",
+   "rank": 5
+  },
+  {
+   "name": "Azure Oil",
+   "rank": 6
+  },
+  {
+   "name": "Indigo Oil",
+   "rank": 7
+  },
+  {
+   "name": "Violet Oil",
+   "rank": 8
+  },
+  {
+   "name": "Crimson Oil",
+   "rank": 9
+  },
+  {
+   "name": "Black Oil",
+   "rank": 10
+  },
+  {
+   "name": "Opalescent Oil",
+   "rank": 11
+  },
+  {
+   "name": "Silver Oil",
+   "rank": 12
+  },
+  {
+   "name": "Golden Oil",
+   "rank": 13
+  },
+  {
+   "name": "Prismatic Oil",
+   "rank": 14
+  }
+ ],
+ "anointments": [
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Opalescent Oil",
+    "Golden Oil"
+   ],
+   "notable": "Crusader",
+   "stats": [
+    "8% increased maximum Mana",
+    "Transfiguration of Mind"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Azure Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Mystic Talents",
+   "stats": [
+    "+30 to Intelligence",
+    "16% increased Spell Damage",
+    "25% increased Mana Regeneration Rate",
+    "+14 to maximum Energy Shield"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Black Oil",
+    "Golden Oil"
+   ],
+   "notable": "No Forgiveness",
+   "stats": [
+    "20% chance for used Retaliation Skills to remain Usable and not consume a Cooldown Use"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Crimson Oil",
+    "Silver Oil"
+   ],
+   "notable": "Hollow Effigy",
+   "stats": [
+    "Your Offering Skills do not require a Corpse"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Violet Oil",
+    "Silver Oil"
+   ],
+   "notable": "Deliberate Brutality",
+   "stats": [
+    "Impales you inflict gain 50% increased Effect once 1 second of Duration has expired"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Crimson Oil",
+    "Golden Oil"
+   ],
+   "notable": "Selective Precision",
+   "stats": [
+    "First and Final shots of Barrage sequences fire Projectiles that Return to you"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Crimson Oil",
+    "Black Oil"
+   ],
+   "notable": "Legacy of the Wilds",
+   "stats": [
+    "Tinctures have 40% increased effect while at or above 10 stacks of Mana Burn"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Indigo Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Vengeant Cascade",
+   "stats": [
+    "Returning Projectiles have 150% increased Speed"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Violet Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Lasting Tempest",
+   "stats": [
+    "50% increased Duration of Elemental Ailments on Enemies"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Crimson Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Bastion of Faith",
+   "stats": [
+    "Consecrated Ground you create also grants",
+    "50% reduced duration of Damaging Ailments on you"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Azure Oil",
+    "Silver Oil"
+   ],
+   "notable": "Always Angry",
+   "stats": [
+    "+8 to Minimum Rage"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Violet Oil",
+    "Golden Oil"
+   ],
+   "notable": "Aspect of Stone",
+   "stats": [
+    "20% chance to Avoid Physical Damage from Hits"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Black Oil",
+    "Silver Oil"
+   ],
+   "notable": "Vinespike Cordial",
+   "stats": [
+    "Inflict a Grasping Vine on Hit against Enemies with fewer than",
+    "8 Grasping Vines during Effect of any Life Flask"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Indigo Oil",
+    "Silver Oil"
+   ],
+   "notable": "Wood, Stone, and Spell",
+   "stats": [
+    "10% increased effect of Arcane Surge on you per Summoned Totem"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Opalescent Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Force of Darkness",
+   "stats": [
+    "Damage Penetrates 15% Chaos Resistance"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Opalescent Oil",
+    "Silver Oil"
+   ],
+   "notable": "Knowledge Barrier",
+   "stats": [
+    "6% increased Energy Shield Recharge Rate for each different type of Mastery you have Allocated"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Silver Oil",
+    "Golden Oil"
+   ],
+   "notable": "Tranquility",
+   "stats": [
+    "5% increased maximum Energy Shield",
+    "Transfiguration of Soul"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Azure Oil",
+    "Black Oil"
+   ],
+   "notable": "Sione's Ambition",
+   "stats": [
+    "Strike Skills which target additional Enemies can do so from 40% further away"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Indigo Oil",
+    "Golden Oil"
+   ],
+   "notable": "Jagged Wounds",
+   "stats": [
+    "20% increased Maximum total Life Recovery per second from",
+    "Leech if you've dealt a Critical Strike recently"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Indigo Oil",
+    "Black Oil"
+   ],
+   "notable": "Deadly Inclinations",
+   "stats": [
+    "+30 to Dexterity",
+    "16% increased Projectile Damage",
+    "18% increased Evasion Rating",
+    "+12 to maximum Life"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Violet Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Beacon of Hope",
+   "stats": [
+    "80% increased Area of Effect of Aura Skills"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Black Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Way of the Warrior",
+   "stats": [
+    "+30 to Strength",
+    "16% increased Melee Damage",
+    "16% increased Armour",
+    "+16 to maximum Life"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Indigo Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Persistence",
+   "stats": [
+    "-10 Physical Damage taken from Hits",
+    "-1 Physical Damage taken from Hits per Level"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Azure Oil",
+    "Golden Oil"
+   ],
+   "notable": "Cleansed Thoughts",
+   "stats": [
+    "Chaos Resistance is doubled"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Azure Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Hardened Scars",
+   "stats": [
+    "15% increased Life Recovery from Flasks",
+    "25% less Damage over Time taken during Effect of any Life Flask"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Black Oil",
+    "Black Oil"
+   ],
+   "notable": "Adaptive Steel",
+   "stats": [
+    "5% chance to Defend with 200% of Armour for each",
+    "time you've been Hit by an Enemy Recently, up to 30%"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Silver Oil",
+    "Silver Oil"
+   ],
+   "notable": "Incorporeal",
+   "stats": [
+    "Elusive is removed from you at 20% effect",
+    "Elusive on you reduces in effect 50% slower"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Crimson Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Mixed Munitions",
+   "stats": [
+    "5% increased Cooldown Recovery Rate for throwing Traps per Mine Detonated Recently"
+   ]
+  },
+  {
+   "category": "exclusive",
+   "oils": [
+    "Prismatic Oil",
+    "Golden Oil",
+    "Golden Oil"
+   ],
+   "notable": "Tenacity",
+   "stats": [
+    "5% increased maximum Life",
+    "Transfiguration of Body"
+   ]
+  },
+  {
+   "category": "keystone",
+   "oils": [
+    "Prismatic Oil",
+    "Prismatic Oil",
+    "Prismatic Oil"
+   ],
+   "notable": "Worship the Blightheart",
+   "stats": [
+    "Create Fungal Ground instead of Consecrated Ground"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Crimson Oil",
+    "Silver Oil"
+   ],
+   "notable": "Lord of the Dead",
+   "stats": [
+    "+1 to Maximum number of Skeletons",
+    "+1 to Maximum number of Raised Zombies",
+    "Minions have 15% increased maximum Life",
+    "Minions deal 20% increased Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Amber Oil",
+    "Amber Oil"
+   ],
+   "notable": "Path of the Warrior",
+   "stats": [
+    "+20 to Strength",
+    "16% increased Physical Damage",
+    "+50 to Armour"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Black Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Adder's Touch",
+   "stats": [
+    "Critical Strikes with Daggers Poison the Enemy",
+    "+25% to Damage over Time Multiplier for Poison from Critical Strikes"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Indigo Oil",
+    "Black Oil"
+   ],
+   "notable": "Mark the Prey",
+   "stats": [
+    "Marked Enemy takes 10% increased Damage",
+    "Marked Enemy has 10% reduced Accuracy Rating"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Clear Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Successive Detonations",
+   "stats": [
+    "10% increased Critical Strike Chance for each Mine Detonated",
+    "Recently, up to 100%",
+    "+4% to Critical Strike Multiplier for each Mine Detonated",
+    "Recently, up to 40%"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Teal Oil",
+    "Violet Oil"
+   ],
+   "notable": "Razor's Edge",
+   "stats": [
+    "35% increased Physical Damage with Swords",
+    "Sword Attacks deal 35% increased Damage with Ailments",
+    "Hits have 35% chance to ignore Enemy Physical Damage Reduction"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Violet Oil",
+    "Black Oil"
+   ],
+   "notable": "Acuity",
+   "stats": [
+    "20% increased Accuracy Rating",
+    "6% increased Attack Speed",
+    "+100 to Accuracy Rating"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Azure Oil",
+    "Violet Oil"
+   ],
+   "notable": "Sacrifice",
+   "stats": [
+    "Minions have 20% increased maximum Life",
+    "Minions Regenerate 1% of Life per second",
+    "Regenerate 1% of Life per second"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Teal Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Whirling Barrier",
+   "stats": [
+    "+8% Chance to Block Attack Damage while wielding a Staff",
+    "+8% Chance to Block Spell Damage while wielding a Staff",
+    "20% chance to gain a Power Charge when you Block"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Indigo Oil",
+    "Silver Oil"
+   ],
+   "notable": "Force Shaper",
+   "stats": [
+    "Gain 10% of Physical Damage as Extra Chaos Damage",
+    "4% increased Attack and Cast Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Teal Oil",
+    "Teal Oil"
+   ],
+   "notable": "Mystic Bulwark",
+   "stats": [
+    "6% Chance to Block Spell Damage",
+    "1% increased Mana Regeneration Rate per 1% Chance to Block Spell Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Crimson Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Command of Steel",
+   "stats": [
+    "+8% Chance to Block Attack Damage while holding a Shield",
+    "50% increased Defences from Equipped Shield"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Verdant Oil",
+    "Black Oil"
+   ],
+   "notable": "Combat Stamina",
+   "stats": [
+    "Regenerate 1% of Life per second",
+    "20% increased Armour",
+    "5% increased maximum Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Black Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Careful Conservationist",
+   "stats": [
+    "Flasks applied to you have 5% increased Effect",
+    "10% reduced Flask Charges used",
+    "20% increased Flask Charges gained if you've dealt a Critical Strike Recently"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Verdant Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Primal Manifestation",
+   "stats": [
+    "30% increased Totem Damage",
+    "30% increased Totem Life",
+    "50% increased Totem Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Black Oil",
+    "Golden Oil"
+   ],
+   "notable": "Arcane Capacitor",
+   "stats": [
+    "15% increased maximum Mana",
+    "10% chance to gain Arcane Surge when you Kill an Enemy",
+    "10% increased Effect of Arcane Surge on you per",
+    "200 Mana spent Recently, up to 50%"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Silver Oil",
+    "Golden Oil"
+   ],
+   "notable": "Thrill of Battle",
+   "stats": [
+    "25% increased Cost Efficiency of Attacks",
+    "Gain 2 Mana per Enemy Hit with Attacks"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Amber Oil",
+    "Silver Oil"
+   ],
+   "notable": "Counterweight",
+   "stats": [
+    "60% increased Critical Strike Chance while wielding a Staff",
+    "+30% to Critical Strike Multiplier while wielding a Staff"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Black Oil",
+    "Black Oil"
+   ],
+   "notable": "Righteous Army",
+   "stats": [
+    "Minions deal 20% increased Damage",
+    "Minions Regenerate 1% of Life per second",
+    "Regenerate 1% of Life per second"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Sepia Oil",
+    "Verdant Oil"
+   ],
+   "notable": "Fending",
+   "stats": [
+    "25% increased Knockback Distance",
+    "15% chance to Knock Enemies Back on hit"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Amber Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Toxic Strikes",
+   "stats": [
+    "15% chance to Poison on Hit",
+    "+15% to Damage over Time Multiplier for Poison"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Opalescent Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Resourcefulness",
+   "stats": [
+    "5% increased maximum Life",
+    "10% increased maximum Energy Shield",
+    "+8% chance to Suppress Spell Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Crimson Oil",
+    "Black Oil"
+   ],
+   "notable": "Arcanist's Dominion",
+   "stats": [
+    "+20 to Intelligence",
+    "5% increased Cast Speed",
+    "20% increased Spell Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Azure Oil",
+    "Azure Oil"
+   ],
+   "notable": "Cannibalistic Rite",
+   "stats": [
+    "25% increased Cost Efficiency of Attacks",
+    "Attack Skills Cost Life instead of 10% of Mana Cost"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Azure Oil",
+    "Azure Oil"
+   ],
+   "notable": "Claws of the Magpie",
+   "stats": [
+    "Claw Attacks deal 25% increased Damage with Hits and Ailments",
+    "10% increased Attack Speed with Claws",
+    "25% chance to Steal Power, Frenzy, and Endurance Charges on Hit with Claws"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Crimson Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Retribution",
+   "stats": [
+    "+10 to Strength and Intelligence",
+    "15% increased Damage",
+    "5% increased Attack and Cast Speed",
+    "Minions deal 15% increased Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Sepia Oil",
+    "Golden Oil"
+   ],
+   "notable": "Spiritual Command",
+   "stats": [
+    "Minions have 8% increased Attack Speed",
+    "Increases and Reductions to Minion Attack Speed also affect you",
+    "Minions have 8% increased Cast Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Crimson Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Coldhearted Calculation",
+   "stats": [
+    "20% increased Mana Regeneration Rate",
+    "+20 to Intelligence",
+    "12% increased Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Amber Oil",
+    "Violet Oil"
+   ],
+   "notable": "Soul Siphon",
+   "stats": [
+    "18% increased maximum Mana",
+    "Gain 10 Mana per Enemy Killed",
+    "+20 to maximum Mana"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Violet Oil",
+    "Black Oil"
+   ],
+   "notable": "Essence Sap",
+   "stats": [
+    "0.5% of Attack Damage Leeched as Mana",
+    "50% increased Maximum total Mana Recovery per second from Leech",
+    "100% increased total Recovery per second from Mana Leech"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Azure Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Strong Arm",
+   "stats": [
+    "+20 to Strength",
+    "25% increased Physical Damage with One Handed Melee Weapons",
+    "5% increased Attack Speed with One Handed Melee Weapons",
+    "Attacks with One Handed Melee Weapons deal 25% increased Damage with Ailments"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Violet Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Light Eater",
+   "stats": [
+    "0.8% of Spell Damage Leeched as Energy Shield",
+    "30% increased Maximum total Energy Shield Recovery per second from Leech",
+    "24% increased Damage while on Full Energy Shield"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Crimson Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Retaliation",
+   "stats": [
+    "Attack Skills deal 20% increased Damage while holding a Shield",
+    "60% increased Defences from Equipped Shield",
+    "8% increased Attack Speed while holding a Shield"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Violet Oil",
+    "Black Oil"
+   ],
+   "notable": "Mental Rapidity",
+   "stats": [
+    "10% increased Cast Speed",
+    "30% increased Mana Regeneration Rate"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Crimson Oil",
+    "Golden Oil"
+   ],
+   "notable": "Arcane Expanse",
+   "stats": [
+    "Spell Skills have 20% increased Area of Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Azure Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Utmost Might",
+   "stats": [
+    "+40 to Strength",
+    "8% increased Strength"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Violet Oil",
+    "Violet Oil"
+   ],
+   "notable": "Courage",
+   "stats": [
+    "30% increased Armour if you have been Hit Recently",
+    "30% increased Evasion Rating if you haven't been Hit Recently",
+    "+15% chance to Suppress Spell Damage if you've Hit an Enemy Recently"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Violet Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Utmost Intellect",
+   "stats": [
+    "+40 to Intelligence",
+    "8% increased Intelligence"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Sepia Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Precision",
+   "stats": [
+    "+20 to Dexterity",
+    "10% increased Accuracy Rating",
+    "6% increased Attack and Cast Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Teal Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Hatchet Master",
+   "stats": [
+    "Axe Attacks deal 24% increased Damage with Hits and Ailments",
+    "10% increased Attack Speed with Axes",
+    "20% chance to gain Onslaught for 4 seconds on Kill"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Teal Oil",
+    "Golden Oil"
+   ],
+   "notable": "Quick Recovery",
+   "stats": [
+    "7% increased maximum Life",
+    "20% increased Mana Regeneration Rate",
+    "Regenerate 0.8% of Life per second"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Indigo Oil",
+    "Silver Oil"
+   ],
+   "notable": "Vanquisher",
+   "stats": [
+    "40% increased Physical Damage",
+    "Crush Enemies for 4 seconds when you Hit them while they are on Full Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Sepia Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Cauterisation",
+   "stats": [
+    "Ignited enemies cannot Ignite you",
+    "Bleeding enemies cannot inflict Bleeding on you"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Verdant Oil",
+    "Violet Oil"
+   ],
+   "notable": "Silent Steps",
+   "stats": [
+    "20% increased Evasion Rating",
+    "40% increased Blind Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Verdant Oil",
+    "Black Oil"
+   ],
+   "notable": "Will of Blades",
+   "stats": [
+    "20% increased Physical Damage",
+    "40% increased Critical Strike Chance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Verdant Oil",
+    "Violet Oil"
+   ],
+   "notable": "Totemic Zeal",
+   "stats": [
+    "30% increased Totem Placement speed",
+    "Spells Cast by Totems have 8% increased Cast Speed",
+    "Attacks used by Totems have 10% increased Attack Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Amber Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Cornered Prey",
+   "stats": [
+    "80% increased Critical Strike Chance against Bleeding Enemies",
+    "+30% to Critical Strike Multiplier against Bleeding Enemies"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Silver Oil",
+    "Silver Oil"
+   ],
+   "notable": "Infused",
+   "stats": [
+    "+1 to Maximum Power Charges"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Black Oil",
+    "Black Oil"
+   ],
+   "notable": "Disintegration",
+   "stats": [
+    "60% increased Critical Strike Chance with Wands",
+    "+30% to Critical Strike Multiplier with Wands",
+    "+20 to Intelligence"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Sepia Oil",
+    "Violet Oil"
+   ],
+   "notable": "Freedom of Movement",
+   "stats": [
+    "10% increased Movement Speed while Phasing",
+    "40% increased Evasion Rating while Phasing",
+    "+20 to Dexterity"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Crimson Oil",
+    "Black Oil"
+   ],
+   "notable": "True Strike",
+   "stats": [
+    "+15% to Critical Strike Multiplier",
+    "45% increased Critical Strike Chance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Crimson Oil",
+    "Silver Oil"
+   ],
+   "notable": "Indomitable Army",
+   "stats": [
+    "Minions have +15% to all Elemental Resistances",
+    "Minions have 15% additional Physical Damage Reduction",
+    "Moving while Bleeding doesn't cause Minions to take extra Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Verdant Oil",
+    "Black Oil"
+   ],
+   "notable": "Trickery",
+   "stats": [
+    "20% increased Critical Strike Chance",
+    "20% increased Damage",
+    "+10 to Dexterity and Intelligence"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Azure Oil",
+    "Golden Oil"
+   ],
+   "notable": "Sanctum of Thought",
+   "stats": [
+    "You take 30% reduced Extra Damage from Critical Strikes",
+    "18% increased Armour",
+    "12% increased maximum Energy Shield"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Verdant Oil",
+    "Silver Oil"
+   ],
+   "notable": "Life Raker",
+   "stats": [
+    "12% increased Attack Speed with Claws",
+    "12% increased Accuracy Rating with Claws",
+    "Gain 6 Life per Enemy Hit with Attacks"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Black Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Serpent Stance",
+   "stats": [
+    "40% increased Critical Strike Chance while wielding a Staff",
+    "+30% to Critical Strike Multiplier while wielding a Staff",
+    "+5% Chance to Block Attack Damage if you've dealt a Critical Strike Recently"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Crimson Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Shaper",
+   "stats": [
+    "40% increased Mana Regeneration Rate",
+    "Regenerate 1% of Life per second"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Teal Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Diamond Skin",
+   "stats": [
+    "+15% to all Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Black Oil",
+    "Golden Oil"
+   ],
+   "notable": "Savagery",
+   "stats": [
+    "+1 to Maximum Frenzy Charges"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Azure Oil",
+    "Azure Oil"
+   ],
+   "notable": "Slaughter",
+   "stats": [
+    "25% increased Physical Damage with Axes",
+    "Axe Attacks deal 25% increased Damage with Ailments",
+    "8% increased Attack Speed with Axes",
+    "Gain 1 Rage on Hit with Axes"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Azure Oil",
+    "Azure Oil"
+   ],
+   "notable": "Prodigal Perfection",
+   "stats": [
+    "20% increased maximum Mana",
+    "2% increased Spell Damage per 100 Maximum Mana, up to 40%"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Violet Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Butchery",
+   "stats": [
+    "25% increased Physical Damage with Two Handed Melee Weapons",
+    "+20 to Strength",
+    "5% increased Attack Speed with Two Handed Melee Weapons",
+    "Attacks with Two Handed Melee Weapons deal 25% increased Damage with Ailments"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Azure Oil",
+    "Violet Oil"
+   ],
+   "notable": "Kinetic Impacts",
+   "stats": [
+    "25% increased Physical Damage with Two Handed Melee Weapons",
+    "Attacks with Two Handed Melee Weapons deal 25% increased Damage with Ailments",
+    "5% chance to deal Double Damage",
+    "10% chance to double Stun Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Teal Oil",
+    "Teal Oil"
+   ],
+   "notable": "Sanctuary",
+   "stats": [
+    "+4% Chance to Block Attack Damage while holding a Shield",
+    "+4% Chance to Block Spell Damage while holding a Shield",
+    "+1% to all maximum Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Black Oil",
+    "Silver Oil"
+   ],
+   "notable": "Multishot",
+   "stats": [
+    "Attacks fire an additional Projectile"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Amber Oil",
+    "Teal Oil"
+   ],
+   "notable": "Ironwood",
+   "stats": [
+    "Totems have 40% additional Physical Damage Reduction",
+    "40% increased Totem Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Opalescent Oil",
+    "Golden Oil"
+   ],
+   "notable": "Dismembering",
+   "stats": [
+    "40% increased Melee Critical Strike Chance",
+    "+20% to Melee Critical Strike Multiplier",
+    "20% chance to Maim Enemies on Critical Strike with Attacks"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Teal Oil",
+    "Azure Oil"
+   ],
+   "notable": "Sentinel",
+   "stats": [
+    "24% increased Evasion Rating and Armour",
+    "+10% to all Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Azure Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Explosive Impact",
+   "stats": [
+    "30% increased Fire Damage",
+    "12% increased Area of Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Black Oil",
+    "Opalescent Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Crackling Speed",
+   "stats": [
+    "24% increased Lightning Damage",
+    "8% increased Cast Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Clear Oil",
+    "Golden Oil"
+   ],
+   "notable": "Lava Lash",
+   "stats": [
+    "30% increased Fire Damage with Attack Skills",
+    "Damage with Weapons Penetrates 8% Fire Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Verdant Oil",
+    "Verdant Oil"
+   ],
+   "notable": "Spirit Void",
+   "stats": [
+    "1% of Attack Damage Leeched as Mana",
+    "40% increased Maximum total Mana Recovery per second from Leech"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Teal Oil",
+    "Azure Oil"
+   ],
+   "notable": "Dreamer",
+   "stats": [
+    "30% increased Mana Regeneration Rate",
+    "15% increased Mana Cost Efficiency"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Amber Oil",
+    "Amber Oil"
+   ],
+   "notable": "Burst of Energy",
+   "stats": [
+    "Recover 15% of Mana when you activate a Tincture"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Azure Oil",
+    "Silver Oil"
+   ],
+   "notable": "Searing Heat",
+   "stats": [
+    "Ignites you inflict deal Damage 15% faster"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Black Oil",
+    "Golden Oil"
+   ],
+   "notable": "Reflexes",
+   "stats": [
+    "30% increased Evasion Rating",
+    "+100 to Evasion Rating",
+    "+10% chance to Suppress Spell Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Crimson Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Ash, Frost and Storm",
+   "stats": [
+    "30% increased Elemental Damage",
+    "30% increased Effect of Non-Damaging Ailments",
+    "10% chance to Freeze, Shock and Ignite"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Azure Oil",
+    "Azure Oil"
+   ],
+   "notable": "Explosive Runes",
+   "stats": [
+    "30% increased Brand Attachment range",
+    "+30% to Brand Critical Strike Multiplier"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Black Oil",
+    "Golden Oil"
+   ],
+   "notable": "Measured Fury",
+   "stats": [
+    "Warcries Exert 1 additional Attack"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Azure Oil",
+    "Violet Oil"
+   ],
+   "notable": "Smashing Strikes",
+   "stats": [
+    "Staff Attacks deal 30% increased Damage with Hits and Ailments",
+    "10% chance to gain an Endurance Charge on Melee Critical Strike",
+    "30% increased Critical Strike Chance with Staves"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Violet Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Flaying",
+   "stats": [
+    "Dagger Attacks deal 24% increased Damage with Hits and Ailments",
+    "12% increased Attack Speed with Daggers",
+    "18% increased Accuracy Rating with Daggers"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Verdant Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Destroyer",
+   "stats": [
+    "25% increased Physical Damage with Two Handed Melee Weapons",
+    "5% increased Attack Speed with Two Handed Melee Weapons",
+    "Attacks with Two Handed Melee Weapons deal 25% increased Damage with Ailments",
+    "25% increased Stun Duration with Two Handed Melee Weapons on Enemies"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Indigo Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Excess Sustenance",
+   "stats": [
+    "15% chance to gain 200 Life on Hit with Attacks"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Azure Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Savage Intensity",
+   "stats": [
+    "30% increased Cost Efficiency of Attacks",
+    "Inherent loss of Rage is 20% slower"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Golden Oil",
+    "Golden Oil"
+   ],
+   "notable": "Unnatural Calm",
+   "stats": [
+    "18% increased maximum Energy Shield",
+    "+1% to maximum Lightning Resistance",
+    "15% increased Energy Shield Recharge Rate"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Azure Oil",
+    "Silver Oil"
+   ],
+   "notable": "Shaman's Dominion",
+   "stats": [
+    "+20% to Critical Strike Multiplier with Totem Skills",
+    "50% increased Critical Strike Chance with Totem Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Azure Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Holy Dominion",
+   "stats": [
+    "24% increased Elemental Damage",
+    "+12% to all Elemental Resistances",
+    "10% chance to Freeze, Shock and Ignite"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Clear Oil",
+    "Amber Oil"
+   ],
+   "notable": "Careful Counterattack",
+   "stats": [
+    "10% chance to Block Spell Damage if you've used a Retaliation Skill Recently",
+    "10% chance to Block Attack Damage if you've used a Retaliation Skill Recently"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Amber Oil",
+    "Golden Oil"
+   ],
+   "notable": "Goliath",
+   "stats": [
+    "50% chance to double Stun Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Teal Oil",
+    "Teal Oil"
+   ],
+   "notable": "Mind Drinker",
+   "stats": [
+    "20% increased maximum Mana",
+    "Recover 2% of Mana on Kill"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Azure Oil",
+    "Violet Oil"
+   ],
+   "notable": "Entrench",
+   "stats": [
+    "+12% chance to Suppress Spell Damage",
+    "Life Flasks gain 3 Charges when you Suppress Spell Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Verdant Oil",
+    "Silver Oil"
+   ],
+   "notable": "High Explosives",
+   "stats": [
+    "60% increased Critical Strike Chance with Traps",
+    "+20% to Critical Strike Multiplier with Traps",
+    "15% chance to gain a Power Charge when your Trap is triggered by an Enemy"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Amber Oil",
+    "Verdant Oil"
+   ],
+   "notable": "Essence Infusion",
+   "stats": [
+    "30% increased Energy Shield Recharge Rate",
+    "15% faster start of Energy Shield Recharge"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Amber Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Divine Wrath",
+   "stats": [
+    "Gain 5% of Physical Damage as Extra Lightning Damage",
+    "Damage Penetrates 5% Lightning Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Violet Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Dark Arts",
+   "stats": [
+    "+8% Chance to Block Attack Damage while Dual Wielding",
+    "+8% Chance to Block Spell Damage while Dual Wielding",
+    "10% increased Attack Speed while Dual Wielding",
+    "10% increased Cast Speed while Dual Wielding"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Silver Oil",
+    "Silver Oil"
+   ],
+   "notable": "Wasting",
+   "stats": [
+    "+10% to Chaos Damage over Time Multiplier",
+    "+17% to Chaos Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Violet Oil",
+    "Violet Oil"
+   ],
+   "notable": "Unstable Munitions",
+   "stats": [
+    "30% increased Trap Damage",
+    "12% increased Area of Effect",
+    "50% increased Trap Trigger Area of Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Verdant Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Farsight",
+   "stats": [
+    "24% increased Damage with Bows",
+    "24% increased Damage Over Time with Bow Skills",
+    "16% increased Accuracy Rating with Bows",
+    "6% increased Attack Speed with Bows"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Black Oil",
+    "Black Oil"
+   ],
+   "notable": "Ribcage Crusher",
+   "stats": [
+    "Mace or Sceptre Attacks deal 24% increased Damage with Hits and Ailments",
+    "6% increased Attack Speed with Maces or Sceptres",
+    "15% increased Area of Effect if you have Stunned an Enemy Recently"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Teal Oil",
+    "Black Oil"
+   ],
+   "notable": "Divine Judgement",
+   "stats": [
+    "50% increased Elemental Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Sepia Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Potency of Will",
+   "stats": [
+    "25% increased Skill Effect Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Crimson Oil",
+    "Golden Oil"
+   ],
+   "notable": "Druidic Rite",
+   "stats": [
+    "20% increased maximum Mana",
+    "20% increased Flask Effect Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Verdant Oil",
+    "Azure Oil"
+   ],
+   "notable": "Executioner",
+   "stats": [
+    "60% increased Damage with Hits against Enemies that are on Low Life",
+    "15% increased Area of Effect if you've Killed Recently"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Azure Oil",
+    "Black Oil"
+   ],
+   "notable": "Finesse",
+   "stats": [
+    "+20 to Dexterity",
+    "8% increased Attack Speed",
+    "15% increased Accuracy Rating"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Crimson Oil",
+    "Golden Oil"
+   ],
+   "notable": "Heart of Oak",
+   "stats": [
+    "20% chance to Avoid being Stunned",
+    "8% increased maximum Life",
+    "Regenerate 2% of Life per Second if you've used a Life Flask in the past 10 seconds"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Teal Oil",
+    "Silver Oil"
+   ],
+   "notable": "Winter Spirit",
+   "stats": [
+    "Gain 10% of Physical Damage as Extra Cold Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Verdant Oil",
+    "Silver Oil"
+   ],
+   "notable": "Tempest Blast",
+   "stats": [
+    "Gain 20% of Wand Physical Damage as Extra Lightning Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Verdant Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Clever Thief",
+   "stats": [
+    "1% of Attack Damage Leeched as Mana",
+    "1% of Attack Damage Leeched as Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Verdant Oil",
+    "Verdant Oil"
+   ],
+   "notable": "Path of the Hunter",
+   "stats": [
+    "+20 to Dexterity",
+    "16% increased Projectile Damage",
+    "+100 to Accuracy Rating"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Indigo Oil",
+    "Silver Oil"
+   ],
+   "notable": "Deflection",
+   "stats": [
+    "+8% Chance to Block Attack Damage while holding a Shield",
+    "25% chance to gain an Endurance Charge when you Block"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Black Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Defiled Forces",
+   "stats": [
+    "Remove Elemental Ailments when you Cast a Curse Spell",
+    "Refresh Duration of Chill and Shock on Enemies you Curse",
+    "Curse Skills have 15% increased Cast Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Violet Oil",
+    "Black Oil"
+   ],
+   "notable": "Adamant",
+   "stats": [
+    "25% increased Armour",
+    "Remove Bleeding when you use a Guard Skill",
+    "Remove Corrupted Blood when you use a Guard Skill",
+    "Guard Skills have 25% increased Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Indigo Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Split Shot",
+   "stats": [
+    "Projectiles have 50% chance for an additional Projectile when Forking"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Silver Oil",
+    "Golden Oil"
+   ],
+   "notable": "Natural Authority",
+   "stats": [
+    "20% increased Warcry Buff Effect",
+    "Enemies Taunted by your Warcries take 8% increased Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Azure Oil",
+    "Black Oil"
+   ],
+   "notable": "Sanctity",
+   "stats": [
+    "+10 to Strength and Intelligence",
+    "20% increased Armour",
+    "10% increased maximum Energy Shield",
+    "Regenerate 1% of Life per second"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Violet Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Serpentine Spellslinger",
+   "stats": [
+    "Spell Skills have +12% to Damage over Time Multiplier for Poison",
+    "Enemies Poisoned by you have -5% to Chaos Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Teal Oil",
+    "Black Oil"
+   ],
+   "notable": "Warrior's Blood",
+   "stats": [
+    "Regenerate 1.8% of Life per second",
+    "+20 to Strength",
+    "20% increased Stun Threshold"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Amber Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Entropy",
+   "stats": [
+    "23% increased Damage over Time",
+    "10% increased Skill Effect Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Amber Oil",
+    "Verdant Oil"
+   ],
+   "notable": "Quickstep",
+   "stats": [
+    "6% increased Movement Speed",
+    "+10% chance to Suppress Spell Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Crimson Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Tolerance",
+   "stats": [
+    "30% chance to Avoid being Poisoned",
+    "30% chance to Avoid Bleeding",
+    "+19% to Chaos Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Violet Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Ballistics",
+   "stats": [
+    "20% increased Projectile Damage",
+    "+20 to Dexterity",
+    "20% increased Projectile Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Sepia Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Savage Skewering",
+   "stats": [
+    "15% increased Impale Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Verdant Oil",
+    "Golden Oil"
+   ],
+   "notable": "Disciple of the Slaughter",
+   "stats": [
+    "+1 to Minimum Frenzy Charges",
+    "8% chance to gain a Frenzy Charge on Kill",
+    "8% increased Damage per Frenzy Charge"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Black Oil",
+    "Black Oil"
+   ],
+   "notable": "Corruption",
+   "stats": [
+    "20% increased Effect of Withered"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Opalescent Oil",
+    "Opalescent Oil",
+    "Golden Oil"
+   ],
+   "notable": "Barbarism",
+   "stats": [
+    "8% increased maximum Life",
+    "+1% to maximum Fire Resistance",
+    "+8% to Fire Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Golden Oil",
+    "Golden Oil",
+    "Golden Oil"
+   ],
+   "notable": "Whispers of Doom",
+   "stats": [
+    "You can apply an additional Curse"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Sepia Oil",
+    "Amber Oil"
+   ],
+   "notable": "Crushing Reply",
+   "stats": [
+    "Retaliation Skills have 50% increased Stun Duration on Enemies",
+    "Retaliation Skills Fortify on Melee Hit"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Silver Oil",
+    "Golden Oil",
+    "Golden Oil"
+   ],
+   "notable": "Prismatic Skin",
+   "stats": [
+    "+2% to all maximum Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Verdant Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Deadly Draw",
+   "stats": [
+    "Damaging Ailments deal damage 10% faster",
+    "30% increased Damage Over Time with Bow Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Violet Oil",
+    "Violet Oil"
+   ],
+   "notable": "Grave Intentions",
+   "stats": [
+    "Minions have +27% to Chaos Resistance",
+    "Minions gain 20% of Maximum Life as Extra Maximum Energy Shield"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Silver Oil",
+    "Silver Oil"
+   ],
+   "notable": "Breath of Rime",
+   "stats": [
+    "30% increased Cold Damage",
+    "50% increased Duration of Cold Ailments"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Opalescent Oil",
+    "Golden Oil"
+   ],
+   "notable": "Dirty Techniques",
+   "stats": [
+    "Damaging Ailments deal damage 15% faster"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Opalescent Oil",
+    "Silver Oil",
+    "Golden Oil"
+   ],
+   "notable": "Tribal Fury",
+   "stats": [
+    "Melee Strike Skills deal Splash Damage to surrounding targets"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Silver Oil",
+    "Silver Oil",
+    "Silver Oil"
+   ],
+   "notable": "Sovereignty",
+   "stats": [
+    "12% increased Mana Reservation Efficiency of Skills",
+    "10% increased effect of Non-Curse Auras from your Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Teal Oil",
+    "Silver Oil"
+   ],
+   "notable": "Backstabbing",
+   "stats": [
+    "30% increased Critical Strike Chance with Daggers",
+    "+30% to Critical Strike Multiplier with Daggers",
+    "100% increased Critical Strike Chance against Enemies that are on Full Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Golden Oil",
+    "Golden Oil"
+   ],
+   "notable": "Veteran's Wrath",
+   "stats": [
+    "Inherent Rage Loss starts 1 second later",
+    "Gain 2 Rage on Melee Hit"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Black Oil",
+    "Silver Oil",
+    "Golden Oil"
+   ],
+   "notable": "Revenge of the Hunted",
+   "stats": [
+    "18% increased Evasion Rating",
+    "10% increased maximum Life",
+    "+10% chance to Suppress Spell Damage while on Full Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Teal Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Bastion Breaker",
+   "stats": [
+    "30% increased Attack Physical Damage",
+    "Hits have 50% chance to ignore Enemy Physical Damage Reduction"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Azure Oil",
+    "Golden Oil"
+   ],
+   "notable": "Breath of Flames",
+   "stats": [
+    "30% increased Fire Damage",
+    "+10% to Fire Damage over Time Multiplier"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Golden Oil",
+    "Golden Oil"
+   ],
+   "notable": "Brutal Skewering",
+   "stats": [
+    "Impales you inflict last 1 additional Hit"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Golden Oil",
+    "Golden Oil"
+   ],
+   "notable": "Golem's Blood",
+   "stats": [
+    "Regenerate 1.6% of Life per second",
+    "10% increased maximum Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Black Oil",
+    "Black Oil",
+    "Golden Oil"
+   ],
+   "notable": "Inveterate",
+   "stats": [
+    "+15% chance to Suppress Spell Damage",
+    "Prevent +3% of Suppressed Spell Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Indigo Oil",
+    "Violet Oil"
+   ],
+   "notable": "Brink of Death",
+   "stats": [
+    "Regenerate 4% of Life per second while on Low Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Golden Oil",
+    "Golden Oil"
+   ],
+   "notable": "Anointed Flesh",
+   "stats": [
+    "+1% to all maximum Elemental Resistances",
+    "20% reduced Elemental Ailment Duration on you",
+    "20% reduced Effect of Chill and Shock on you"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Teal Oil",
+    "Violet Oil"
+   ],
+   "notable": "Master of Wounds",
+   "stats": [
+    "+12% to Damage over Time Multiplier for Bleeding",
+    "30% reduced Bleed Duration on you"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Golden Oil",
+    "Golden Oil"
+   ],
+   "notable": "Wild Hunger",
+   "stats": [
+    "0.8% of Attack Damage Leeched as Life",
+    "30% increased Maximum total Life Recovery per second from Leech"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Golden Oil",
+    "Golden Oil"
+   ],
+   "notable": "Steadfast",
+   "stats": [
+    "+3 to maximum Fortification",
+    "Regenerate 0.1% of Life per second per Fortification"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Golden Oil",
+    "Golden Oil"
+   ],
+   "notable": "Soul of Steel",
+   "stats": [
+    "30% increased Armour",
+    "+1% to all maximum Elemental Resistances",
+    "+150 to Armour"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Teal Oil",
+    "Azure Oil"
+   ],
+   "notable": "Steelwood Stance",
+   "stats": [
+    "Staff Attacks deal 30% increased Damage with Hits and Ailments",
+    "+800 Armour if you've Blocked Recently",
+    "+10% Chance to Block Attack Damage while wielding a Staff"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Crimson Oil",
+    "Black Oil"
+   ],
+   "notable": "One With Nature",
+   "stats": [
+    "24% increased Elemental Damage with Attack Skills",
+    "24% increased Critical Strike Chance for Attacks",
+    "+8% to all Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Crimson Oil",
+    "Silver Oil"
+   ],
+   "notable": "Blunt Trauma",
+   "stats": [
+    "Knocks Back Enemies if you get a Critical Strike with a Staff",
+    "40% increased Critical Strike Chance with Staves",
+    "+20% to Critical Strike Multiplier with Staves"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Verdant Oil",
+    "Azure Oil"
+   ],
+   "notable": "Arsonist",
+   "stats": [
+    "Regenerate 1.2% of Life per second",
+    "+10% to Fire Damage over Time Multiplier"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Azure Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Flash Freeze",
+   "stats": [
+    "25% increased Cold Damage",
+    "30% increased Effect of Cold Ailments",
+    "15% chance to Freeze"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Amber Oil",
+    "Black Oil"
+   ],
+   "notable": "Divine Fury",
+   "stats": [
+    "Gain 5% of Physical Damage as Extra Fire Damage",
+    "Damage Penetrates 5% Fire Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Sepia Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Berserking",
+   "stats": [
+    "6% increased Attack Speed",
+    "+5 to Maximum Rage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Opalescent Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Volatile Mines",
+   "stats": [
+    "Mines have 30% increased Detonation Speed",
+    "Can have up to 3 additional Remote Mines placed at a time",
+    "30% increased Mine Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Sepia Oil",
+    "Silver Oil"
+   ],
+   "notable": "Fangs of Frost",
+   "stats": [
+    "30% increased Cold Damage with Attack Skills",
+    "Damage with Weapons Penetrates 8% Cold Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Teal Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Divine Fervour",
+   "stats": [
+    "+10 to Strength and Intelligence",
+    "30% increased Melee Critical Strike Chance",
+    "20% increased Attack Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Verdant Oil",
+    "Golden Oil"
+   ],
+   "notable": "Insightfulness",
+   "stats": [
+    "10% increased maximum Energy Shield",
+    "16% increased maximum Mana",
+    "16% increased Mana Cost Efficiency"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Indigo Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Deep Breaths",
+   "stats": [
+    "35% increased Warcry Cooldown Recovery Rate",
+    "Warcry Skills have 40% increased Area of Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Black Oil",
+    "Opalescent Oil",
+    "Golden Oil"
+   ],
+   "notable": "Assassination",
+   "stats": [
+    "+25% to Critical Strike Multiplier",
+    "25% increased Critical Strike Chance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Black Oil",
+    "Silver Oil",
+    "Silver Oil"
+   ],
+   "notable": "Discipline and Training",
+   "stats": [
+    "+30 to maximum Life",
+    "10% increased maximum Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Indigo Oil",
+    "Golden Oil"
+   ],
+   "notable": "Veteran Soldier",
+   "stats": [
+    "+15% to Physical Damage over Time Multiplier",
+    "+25 to maximum Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Verdant Oil",
+    "Teal Oil"
+   ],
+   "notable": "Robust",
+   "stats": [
+    "Regenerate 1.2% of Life per second",
+    "Regenerate 10 Life per second"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Azure Oil",
+    "Golden Oil"
+   ],
+   "notable": "Heart of Flame",
+   "stats": [
+    "30% increased Fire Damage",
+    "Damage Penetrates 6% Fire Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Amber Oil",
+    "Azure Oil"
+   ],
+   "notable": "Poisonous Fangs",
+   "stats": [
+    "+10% to Damage over Time Multiplier for Poison",
+    "Claw Attacks deal 25% increased Damage with Ailments",
+    "6% increased Attack Speed with Claws"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Teal Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Warrior Training",
+   "stats": [
+    "+0.2 metres to Melee Strike Range",
+    "Melee Skills have 12% increased Area of Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Amber Oil",
+    "Verdant Oil"
+   ],
+   "notable": "Path of the Savant",
+   "stats": [
+    "+20 to Intelligence",
+    "+20 to maximum Mana",
+    "16% increased Spell Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Azure Oil",
+    "Azure Oil"
+   ],
+   "notable": "Bone Breaker",
+   "stats": [
+    "30% increased Physical Damage with Maces or Sceptres",
+    "15% increased Area of Effect",
+    "Mace or Sceptre Attacks deal 30% increased Damage with Ailments"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Silver Oil",
+    "Golden Oil"
+   ],
+   "notable": "Essence Surge",
+   "stats": [
+    "+30 to maximum Energy Shield",
+    "20% faster start of Energy Shield Recharge"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Silver Oil",
+    "Golden Oil"
+   ],
+   "notable": "Ravenous Horde",
+   "stats": [
+    "Minions have 30% increased Movement Speed",
+    "Minions have 30% chance to gain Onslaught for 4 seconds on Kill"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Violet Oil",
+    "Black Oil"
+   ],
+   "notable": "Aggressive Bastion",
+   "stats": [
+    "30% increased Physical Attack Damage while holding a Shield",
+    "+8% Chance to Block Attack Damage while holding a Shield",
+    "Attack Skills deal 30% increased Damage with Ailments while holding a Shield",
+    "10% chance to gain an Endurance Charge on Kill while holding a Shield"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Clear Oil",
+    "Verdant Oil"
+   ],
+   "notable": "Colloidal Mixture",
+   "stats": [
+    "Tinctures applied to you have 15% increased Effect",
+    "Tinctures applied to you have 15% increased Effect if you've used a Life Flask Recently"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Silver Oil",
+    "Golden Oil"
+   ],
+   "notable": "Ethereal Feast",
+   "stats": [
+    "1% of Spell Damage Leeched as Energy Shield",
+    "40% increased Maximum total Energy Shield Recovery per second from Leech"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Opalescent Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Fatal Blade",
+   "stats": [
+    "+25% to Critical Strike Multiplier with Swords",
+    "50% increased Critical Strike Chance with Swords"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Black Oil",
+    "Black Oil"
+   ],
+   "notable": "Expert Hunter",
+   "stats": [
+    "20% increased Effect of your Marks"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Opalescent Oil",
+    "Golden Oil"
+   ],
+   "notable": "Art of the Gladiator",
+   "stats": [
+    "10% increased Attack Speed",
+    "+20 to Dexterity",
+    "Ignore all Movement Penalties from Armour",
+    "10% increased Accuracy Rating"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Opalescent Oil",
+    "Opalescent Oil",
+    "Silver Oil"
+   ],
+   "notable": "Blood Drinker",
+   "stats": [
+    "10% increased maximum Life",
+    "Recover 2% of Life on Kill"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Opalescent Oil",
+    "Golden Oil"
+   ],
+   "notable": "Heart of Ice",
+   "stats": [
+    "30% increased Cold Damage",
+    "Damage Penetrates 6% Cold Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Crimson Oil",
+    "Golden Oil"
+   ],
+   "notable": "Survivalist",
+   "stats": [
+    "24% increased Evasion Rating",
+    "+8% to all Elemental Resistances",
+    "+1% to maximum Cold Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Violet Oil",
+    "Violet Oil"
+   ],
+   "notable": "Intuition",
+   "stats": [
+    "5% increased maximum Life",
+    "+8% chance to Suppress Spell Damage",
+    "15% increased Evasion Rating"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Black Oil",
+    "Opalescent Oil",
+    "Silver Oil"
+   ],
+   "notable": "Piercing Shots",
+   "stats": [
+    "Projectiles Pierce 2 additional Targets"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Black Oil",
+    "Golden Oil"
+   ],
+   "notable": "Endurance",
+   "stats": [
+    "+1 to Maximum Endurance Charges"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Verdant Oil",
+    "Violet Oil"
+   ],
+   "notable": "Deep Thoughts",
+   "stats": [
+    "20% increased maximum Mana",
+    "20% increased Mana Regeneration Rate",
+    "+20 to Intelligence"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Black Oil",
+    "Golden Oil"
+   ],
+   "notable": "Defiant Stand",
+   "stats": [
+    "Gain 3 Endurance Charges when you consume maximum Valour to place a Banner",
+    "Gain 3 Frenzy Charges when you consume maximum Valour to place a Banner"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Verdant Oil",
+    "Violet Oil"
+   ],
+   "notable": "Heavy Draw",
+   "stats": [
+    "30% increased Physical Damage with Bows",
+    "30% increased Damage Over Time with Bow Skills",
+    "50% increased Stun Duration with Bows on Enemies"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Opalescent Oil",
+    "Golden Oil"
+   ],
+   "notable": "Master of Blades",
+   "stats": [
+    "30% increased Physical Damage",
+    "+30 to Strength",
+    "Hits have 30% chance to ignore Enemy Physical Damage Reduction"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Clear Oil",
+    "Black Oil"
+   ],
+   "notable": "Annihilation",
+   "stats": [
+    "+15% to Critical Strike Multiplier for Spell Damage",
+    "50% increased Spell Critical Strike Chance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Verdant Oil",
+    "Teal Oil"
+   ],
+   "notable": "Fury Bolts",
+   "stats": [
+    "20% increased Projectile Damage",
+    "+20 to Strength",
+    "20% increased Projectile Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Amber Oil",
+    "Azure Oil"
+   ],
+   "notable": "Elemental Focus",
+   "stats": [
+    "20% increased Elemental Damage",
+    "20% increased Duration of Elemental Ailments on Enemies",
+    "20% increased Effect of Non-Damaging Ailments"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Silver Oil",
+    "Silver Oil"
+   ],
+   "notable": "Frenetic",
+   "stats": [
+    "+1 to Maximum Frenzy Charges"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Azure Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Clever Construction",
+   "stats": [
+    "10% Chance for Traps to Trigger an additional time"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Black Oil",
+    "Silver Oil"
+   ],
+   "notable": "Crystal Skin",
+   "stats": [
+    "20% chance to Avoid Elemental Ailments",
+    "+1% to all maximum Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Crimson Oil",
+    "Silver Oil"
+   ],
+   "notable": "Explosive Elements",
+   "stats": [
+    "Mine Damage Penetrates 10% Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Crimson Oil",
+    "Silver Oil"
+   ],
+   "notable": "Arcane Retaliation",
+   "stats": [
+    "25% more Spell Damage if you've been Stunned while Casting Recently"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Opalescent Oil",
+    "Golden Oil"
+   ],
+   "notable": "Renowned Deeds",
+   "stats": [
+    "+30 to maximum Valour"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Silver Oil",
+    "Silver Oil",
+    "Golden Oil"
+   ],
+   "notable": "Spiritual Aid",
+   "stats": [
+    "Increases and Reductions to Minion Damage also affect you"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Amber Oil",
+    "Black Oil"
+   ],
+   "notable": "Cleaving",
+   "stats": [
+    "30% increased Physical Damage with Axes",
+    "Axe Attacks deal 30% increased Damage with Ailments",
+    "15% chance to Intimidate Enemies for 4 seconds on Hit with Attacks"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Opalescent Oil",
+    "Golden Oil"
+   ],
+   "notable": "Foresight",
+   "stats": [
+    "+20 to maximum Energy Shield",
+    "14% increased maximum Energy Shield",
+    "10% increased Energy Shield Recharge Rate"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Silver Oil",
+    "Silver Oil"
+   ],
+   "notable": "Watchtowers",
+   "stats": [
+    "24% increased Totem Damage",
+    "Attack Skills have +1 to maximum number of Summoned Ballista Totems",
+    "1% increased Movement Speed per Summoned Totem"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Black Oil",
+    "Golden Oil",
+    "Golden Oil"
+   ],
+   "notable": "Nomadic Teachings",
+   "stats": [
+    "+2% to all maximum Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Black Oil",
+    "Silver Oil"
+   ],
+   "notable": "Purity of Flesh",
+   "stats": [
+    "10% increased maximum Life",
+    "+8% to Chaos Resistance",
+    "8% increased maximum Energy Shield"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Verdant Oil",
+    "Azure Oil"
+   ],
+   "notable": "Battle Rouse",
+   "stats": [
+    "10% of Damage taken Recouped as Mana",
+    "15% increased maximum Mana"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Azure Oil",
+    "Black Oil"
+   ],
+   "notable": "Ambidexterity",
+   "stats": [
+    "60% increased Attack Damage with Main Hand while Dual Wielding",
+    "30% increased Attack Speed with Off Hand while Dual Wielding"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Opalescent Oil",
+    "Opalescent Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Tireless",
+   "stats": [
+    "10% increased maximum Life",
+    "10% increased Cost Efficiency"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Silver Oil",
+    "Silver Oil"
+   ],
+   "notable": "Instability",
+   "stats": [
+    "+1 to Maximum Power Charges"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Silver Oil",
+    "Silver Oil"
+   ],
+   "notable": "Arcane Chemistry",
+   "stats": [
+    "15% increased maximum Mana",
+    "30% increased Mana Recovery from Flasks",
+    "Mana Flasks gain 1 Charge every 3 seconds"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Silver Oil",
+    "Golden Oil"
+   ],
+   "notable": "Vitality Void",
+   "stats": [
+    "1% of Attack Damage Leeched as Life",
+    "40% increased Maximum total Life Recovery per second from Leech"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Violet Oil",
+    "Violet Oil"
+   ],
+   "notable": "Spinecruncher",
+   "stats": [
+    "30% increased Physical Damage with Maces or Sceptres",
+    "Mace or Sceptre Attacks deal 30% increased Damage with Ailments",
+    "100% increased Stun Duration against Enemies that are on Full Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Teal Oil",
+    "Teal Oil"
+   ],
+   "notable": "Deep Wisdom",
+   "stats": [
+    "+20 to Intelligence",
+    "+20 to maximum Mana",
+    "+20 to maximum Energy Shield"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Teal Oil",
+    "Black Oil"
+   ],
+   "notable": "Defiance",
+   "stats": [
+    "Attack Skills deal 24% increased Damage while holding a Shield",
+    "+3% Chance to Block Attack Damage while holding a Shield",
+    "60% increased Defences from Equipped Shield"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Verdant Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Wicked Blade",
+   "stats": [
+    "30% increased Damage with Bleeding",
+    "20% increased Bleeding Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Prismatic Oil",
+    "Violet Oil",
+    "Violet Oil"
+   ],
+   "notable": "Heart of Darkness",
+   "stats": [
+    "27% increased Chaos Damage",
+    "Damage Penetrates 7% Chaos Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Clear Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Eagle Eye",
+   "stats": [
+    "20% increased Accuracy Rating",
+    "20% increased Critical Strike Chance",
+    "+150 to Accuracy Rating"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Sepia Oil",
+    "Teal Oil"
+   ],
+   "notable": "Spiked Bulwark",
+   "stats": [
+    "28% increased Armour",
+    "Reflects 50 Physical Damage to Melee Attackers"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Indigo Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Wall of Steel",
+   "stats": [
+    "+300 Armour if you've Blocked Recently",
+    "+10% Chance to Block Attack Damage while Dual Wielding or holding a Shield"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Teal Oil",
+    "Golden Oil"
+   ],
+   "notable": "Influence",
+   "stats": [
+    "14% increased effect of Non-Curse Auras from your Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Crimson Oil",
+    "Black Oil"
+   ],
+   "notable": "Fire Walker",
+   "stats": [
+    "25% increased Fire Damage",
+    "+15% to Fire Resistance",
+    "5% increased Cast Speed with Fire Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Teal Oil",
+    "Azure Oil"
+   ],
+   "notable": "Discord Artisan",
+   "stats": [
+    "15% increased Damage for each Herald affecting you",
+    "20% increased Effect of Herald Buffs on you"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Black Oil",
+    "Golden Oil"
+   ],
+   "notable": "Faith and Steel",
+   "stats": [
+    "15% increased Armour",
+    "10% increased maximum Energy Shield",
+    "+8% to all Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Crimson Oil",
+    "Golden Oil"
+   ],
+   "notable": "Fingers of Frost",
+   "stats": [
+    "30% chance to Freeze Enemies which are Chilled",
+    "Enemies Become Chilled as they Unfreeze, causing 30% reduced Action Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Amber Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Harvester of Foes",
+   "stats": [
+    "30% increased Physical Damage with Axes",
+    "Axe Attacks deal 30% increased Damage with Ailments",
+    "12% increased Impale Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Crimson Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Nimbleness",
+   "stats": [
+    "8% increased Cast Speed",
+    "+15% to Critical Strike Multiplier for Spell Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Crimson Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Arcane Focus",
+   "stats": [
+    "20% increased maximum Energy Shield",
+    "10% faster start of Energy Shield Recharge",
+    "+10 to Intelligence"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Teal Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Dazzling Strikes",
+   "stats": [
+    "20% chance to Blind Enemies on Hit with Attacks",
+    "20% increased Blind Effect",
+    "50% increased Critical Strike Chance against Blinded Enemies"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Opalescent Oil",
+    "Silver Oil"
+   ],
+   "notable": "Natural Remedies",
+   "stats": [
+    "Flasks applied to you have 10% increased Effect",
+    "20% increased Flask Effect Duration",
+    "Remove Maim and Hinder when you use a Flask"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Indigo Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Harpooner",
+   "stats": [
+    "30% increased Effect of Impales you inflict with Two Handed Weapons on Non-Impaled Enemies",
+    "20% chance to Impale Enemies on Hit with Two Handed Weapons",
+    "50% increased Impale Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Verdant Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Relentless",
+   "stats": [
+    "25% increased Physical Damage",
+    "Regenerate 1% of Life per second if you have Stunned an Enemy Recently"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Black Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Master Sapper",
+   "stats": [
+    "30% increased Trap Damage",
+    "Can have up to 2 additional Traps placed at a time",
+    "15% chance to gain a Frenzy Charge when your Trap is triggered by an Enemy"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Crimson Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Disciple of the Unyielding",
+   "stats": [
+    "+1 to Minimum Endurance Charges",
+    "8% chance to gain an Endurance Charge on Kill",
+    "8% increased Damage per Endurance Charge"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Azure Oil",
+    "Golden Oil"
+   ],
+   "notable": "Doom Cast",
+   "stats": [
+    "60% increased Spell Critical Strike Chance",
+    "+15% to Critical Strike Multiplier for Spell Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Opalescent Oil",
+    "Silver Oil"
+   ],
+   "notable": "Leadership",
+   "stats": [
+    "30% increased Area of Effect of Aura Skills",
+    "6% increased effect of Non-Curse Auras from your Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Amber Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Replenishing Remedies",
+   "stats": [
+    "Life Flasks gain 2 Charges every 3 seconds",
+    "Mana Flasks gain 2 Charges every 3 seconds",
+    "15% increased Flask Charges gained"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Opalescent Oil",
+    "Silver Oil"
+   ],
+   "notable": "Vengeance",
+   "stats": [
+    "Gain 3 Rage when Hit by an Enemy",
+    "Every Rage also grants 1% increased Armour"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Amber Oil",
+    "Teal Oil"
+   ],
+   "notable": "Weathered Hunter",
+   "stats": [
+    "20% increased Accuracy Rating",
+    "+10% to all Elemental Resistances",
+    "+100 to Accuracy Rating"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Opalescent Oil",
+    "Silver Oil"
+   ],
+   "notable": "Master of the Arena",
+   "stats": [
+    "+20 to Strength",
+    "+0.3 metres to Melee Strike Range",
+    "10% increased Melee Physical Damage",
+    "Regenerate 1% of Life per second"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Crimson Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Soul Thief",
+   "stats": [
+    "10% increased maximum Energy Shield",
+    "15% increased Evasion Rating",
+    "Recover 2% of Energy Shield on Kill"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Indigo Oil",
+    "Golden Oil"
+   ],
+   "notable": "Presage",
+   "stats": [
+    "Herald Skills have 25% increased Area of Effect",
+    "20% increased Mana Reservation Efficiency of Herald Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Black Oil",
+    "Silver Oil"
+   ],
+   "notable": "Overcharge",
+   "stats": [
+    "+1 to Maximum Power Charges"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Silver Oil",
+    "Silver Oil"
+   ],
+   "notable": "Thick Skin",
+   "stats": [
+    "10% increased maximum Life",
+    "8% chance to Avoid Elemental Ailments"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Crimson Oil",
+    "Golden Oil"
+   ],
+   "notable": "Harsh Lessons",
+   "stats": [
+    "+12% to Damage Over Time Multiplier with Spell Skills",
+    "20% reduced Duration of Ailments on You"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Indigo Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Seasoned Swordplay",
+   "stats": [
+    "50% increased Mana Reservation Efficiency of Stance Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Crimson Oil",
+    "Golden Oil"
+   ],
+   "notable": "Champion of the Cause",
+   "stats": [
+    "6% increased effect of Non-Curse Auras from your Skills",
+    "8% increased Reservation Efficiency of Skills",
+    "12% increased Area of Effect of Aura Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Violet Oil",
+    "Golden Oil"
+   ],
+   "notable": "Born to Fight",
+   "stats": [
+    "+20 to Strength",
+    "26% increased Physical Damage",
+    "4% increased Attack Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Violet Oil",
+    "Black Oil"
+   ],
+   "notable": "Graceful Assault",
+   "stats": [
+    "30% increased Armour and Evasion Rating during Onslaught",
+    "10% chance to gain Onslaught for 4 seconds on Kill",
+    "30% increased Effect of Onslaught on you"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Crimson Oil",
+    "Golden Oil"
+   ],
+   "notable": "Bloodless",
+   "stats": [
+    "Enemies Cannot Leech Life From you",
+    "10% increased maximum Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Teal Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Sleight of Hand",
+   "stats": [
+    "20% increased Damage with One Handed Weapons",
+    "8% increased Attack Speed with One Handed Weapons",
+    "Attacks with One Handed Weapons deal 30% increased Damage with Ailments"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Crimson Oil",
+    "Golden Oil"
+   ],
+   "notable": "Heart and Soul",
+   "stats": [
+    "8% increased maximum Life",
+    "12% increased maximum Mana"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Verdant Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Versatility",
+   "stats": [
+    "15% increased Accuracy Rating",
+    "+20 to Dexterity and Intelligence",
+    "5% increased Movement Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Black Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Claws of the Hawk",
+   "stats": [
+    "60% increased Critical Strike Chance with Claws",
+    "+20% to Critical Strike Multiplier with Claws"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Verdant Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Blast Radius",
+   "stats": [
+    "10% increased Area of Effect",
+    "20% increased Area Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Black Oil",
+    "Black Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "As The Mountain",
+   "stats": [
+    "+12% Chance to Block Attack Damage while Dual Wielding or holding a Shield",
+    "+3% to maximum Chance to Block Attack Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Violet Oil",
+    "Silver Oil"
+   ],
+   "notable": "Taste for Blood",
+   "stats": [
+    "1% of Attack Damage Leeched as Life",
+    "30% increased Maximum total Life Recovery per second from Leech"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Opalescent Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Vigour",
+   "stats": [
+    "+1 to Maximum Endurance Charges"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Crimson Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Light of Divinity",
+   "stats": [
+    "20% increased Spell Damage",
+    "+10 to Strength and Intelligence",
+    "30% increased Spell Critical Strike Chance",
+    "10% increased Light Radius"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Violet Oil",
+    "Golden Oil"
+   ],
+   "notable": "Hasty Demise",
+   "stats": [
+    "30% increased Damage Over Time with Spell Skills",
+    "8% increased Cast Speed",
+    "10% reduced Skill Effect Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Black Oil",
+    "Silver Oil"
+   ],
+   "notable": "Arcane Potency",
+   "stats": [
+    "+30% to Critical Strike Multiplier for Spell Damage",
+    "30% increased Spell Critical Strike Chance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Black Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Feller of Foes",
+   "stats": [
+    "Axe Attacks deal 30% increased Damage with Hits and Ailments",
+    "+40% to Critical Strike Multiplier with Axes",
+    "+200 to Accuracy Rating with Axes"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Black Oil",
+    "Black Oil"
+   ],
+   "notable": "Acrimony",
+   "stats": [
+    "+15% to Damage over Time Multiplier"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Indigo Oil",
+    "Silver Oil"
+   ],
+   "notable": "Contemplative Meditation",
+   "stats": [
+    "20% increased Cost Efficiency",
+    "8% increased Reservation Efficiency of Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Violet Oil",
+    "Golden Oil"
+   ],
+   "notable": "Disemboweling",
+   "stats": [
+    "50% increased Melee Critical Strike Chance",
+    "+25% to Melee Critical Strike Multiplier"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Black Oil",
+    "Black Oil",
+    "Black Oil"
+   ],
+   "notable": "Disciple of the Forbidden",
+   "stats": [
+    "+1 to Minimum Power Charges",
+    "8% chance to gain a Power Charge on Kill",
+    "8% increased Damage per Power Charge"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Black Oil",
+    "Silver Oil"
+   ],
+   "notable": "Hematophagy",
+   "stats": [
+    "100% increased total Recovery per second from Life Leech",
+    "40% increased Maximum total Life Recovery per second from Leech"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Azure Oil",
+    "Crimson Oil"
+   ],
+   "notable": "From the Shadows",
+   "stats": [
+    "12% increased Attack Speed with Daggers",
+    "40% increased Elusive Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Violet Oil",
+    "Golden Oil"
+   ],
+   "notable": "Trick Shot",
+   "stats": [
+    "30% increased Chaining range"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Violet Oil",
+    "Golden Oil"
+   ],
+   "notable": "Written in Blood",
+   "stats": [
+    "10% increased maximum Life",
+    "10% increased maximum Energy Shield",
+    "+10 to Strength"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Silver Oil",
+    "Golden Oil"
+   ],
+   "notable": "Golem Commander",
+   "stats": [
+    "+1 to maximum number of Summoned Golems",
+    "40% increased Effect of Buffs granted by your Golems"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Clear Oil",
+    "Violet Oil"
+   ],
+   "notable": "Practical Application",
+   "stats": [
+    "25% chance to Ignore Stuns while Casting",
+    "+20 to Strength and Dexterity",
+    "+10% to all Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Crimson Oil",
+    "Silver Oil"
+   ],
+   "notable": "Death Attunement",
+   "stats": [
+    "+1 to Maximum number of Spectres",
+    "+1 to Maximum number of Raised Zombies",
+    "+1 to Maximum number of Skeletons"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Azure Oil",
+    "Golden Oil"
+   ],
+   "notable": "Heart of Thunder",
+   "stats": [
+    "30% increased Lightning Damage",
+    "Damage Penetrates 6% Lightning Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Crimson Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Dance of Blades",
+   "stats": [
+    "You have Onslaught if you've changed Stance Recently"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Violet Oil",
+    "Golden Oil"
+   ],
+   "notable": "Spirit of War",
+   "stats": [
+    "25% increased Cost Efficiency of Attacks",
+    "0.5% of Physical Attack Damage Leeched as Mana"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Black Oil",
+    "Silver Oil"
+   ],
+   "notable": "Fervour",
+   "stats": [
+    "+1 to Maximum Frenzy Charges"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Indigo Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Empowered Bond",
+   "stats": [
+    "+2 to Level of all Link Skill Gems"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Indigo Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Powerful Bond",
+   "stats": [
+    "Curses are inflicted on you instead of Linked targets",
+    "20% increased Buff Effect of your Links for which 50% of Link Duration has Expired"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Opalescent Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Bravery",
+   "stats": [
+    "24% increased Evasion Rating and Armour",
+    "8% increased maximum Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Verdant Oil",
+    "Teal Oil"
+   ],
+   "notable": "Depth Perception",
+   "stats": [
+    "20% increased Accuracy Rating",
+    "25% increased Critical Strike Chance",
+    "+100 to Accuracy Rating"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Violet Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Aspect of the Lynx",
+   "stats": [
+    "20% increased Attack Damage",
+    "5% increased Movement Speed",
+    "20% increased Critical Strike Chance for Attacks"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Azure Oil",
+    "Black Oil"
+   ],
+   "notable": "Primal Spirit",
+   "stats": [
+    "+20 to Strength and Intelligence",
+    "20% increased maximum Mana",
+    "Gain 4 Mana per Enemy Hit with Attacks if you've used a Mana Flask in the past 10 seconds"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Crimson Oil",
+    "Black Oil"
+   ],
+   "notable": "Coordination",
+   "stats": [
+    "10% increased Attack Speed",
+    "8% increased Cast Speed",
+    "+10 to Dexterity and Intelligence"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Indigo Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Surveillance",
+   "stats": [
+    "Attacks used by Totems have 8% increased Attack Speed",
+    "Each Totem applies 1% increased Damage taken to Enemies near it",
+    "Attack Skills have +1 to maximum number of Summoned Ballista Totems"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Violet Oil",
+    "Black Oil"
+   ],
+   "notable": "Revelry",
+   "stats": [
+    "10% increased Effect of Non-Curse Auras from your Skills on Enemies",
+    "15% increased maximum Mana",
+    "+25 to maximum Mana"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Crimson Oil",
+    "Silver Oil"
+   ],
+   "notable": "Devotion",
+   "stats": [
+    "10% increased maximum Life",
+    "25% increased Effect of Consecrated Ground you create"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Verdant Oil",
+    "Black Oil"
+   ],
+   "notable": "Rampart",
+   "stats": [
+    "30% increased Armour and Evasion Rating while Fortified",
+    "Fortifying Hits against Unique Enemies grant 100% increased Fortification"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Black Oil",
+    "Golden Oil"
+   ],
+   "notable": "Savage Wounds",
+   "stats": [
+    "Bleeding you inflict deals Damage 15% faster"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Azure Oil",
+    "Golden Oil"
+   ],
+   "notable": "Rallying Icon",
+   "stats": [
+    "Banner Skills have 15% increased Aura Effect",
+    "Banners also grant +5% to all Elemental Resistances to you and Allies"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Teal Oil",
+    "Black Oil"
+   ],
+   "notable": "Enigmatic Reach",
+   "stats": [
+    "3% increased Area of Effect per Power Charge",
+    "+8% Chance to Block Spell Damage while wielding a Staff",
+    "25% chance to gain a Power Charge when you Block Spell Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Teal Oil",
+    "Black Oil"
+   ],
+   "notable": "Arcane Guarding",
+   "stats": [
+    "60% increased Energy Shield from Equipped Shield",
+    "+10% Chance to Block Spell Damage while holding a Shield"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Teal Oil",
+    "Golden Oil"
+   ],
+   "notable": "Snowforged",
+   "stats": [
+    "Enemies Ignited or Chilled by you have -5% to Elemental Resistances",
+    "25% increased Fire Damage",
+    "25% increased Cold Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Violet Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Bannerman",
+   "stats": [
+    "Banner Skills have 20% increased Duration",
+    "Your Banner Buffs Linger on you for 3 seconds after you leave the Area"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Black Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Blacksmith's Clout",
+   "stats": [
+    "35% increased Physical Damage with Maces or Sceptres",
+    "Mace or Sceptre Attacks deal 35% increased Damage with Ailments",
+    "+35% to Critical Strike Multiplier with Maces or Sceptres"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Indigo Oil",
+    "Golden Oil"
+   ],
+   "notable": "Settling Ash",
+   "stats": [
+    "Nearby Enemies are Covered in Ash if you haven't moved in the past 2 seconds"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Silver Oil",
+    "Golden Oil"
+   ],
+   "notable": "Void Barrier",
+   "stats": [
+    "12% increased maximum Energy Shield",
+    "18% increased Evasion Rating",
+    "+10% chance to Suppress Spell Damage while on Full Energy Shield"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Opalescent Oil",
+    "Silver Oil",
+    "Silver Oil"
+   ],
+   "notable": "Skittering Runes",
+   "stats": [
+    "50% increased Area of Effect of Hex Skills",
+    "20% increased Mana Reservation Efficiency of Curse Aura Skills",
+    "20% increased Mana Cost Efficiency of Curse Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Indigo Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Winter's Embrace",
+   "stats": [
+    "60% increased Freeze Duration on Enemies",
+    "30% increased Damage if you've Shattered an Enemy Recently"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Indigo Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Unfaltering",
+   "stats": [
+    "50% increased Stun Threshold",
+    "10% of Damage taken from Stunning Hits is Recovered as Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Teal Oil",
+    "Golden Oil"
+   ],
+   "notable": "Nightstalker",
+   "stats": [
+    "+30% to Critical Strike Multiplier with Daggers",
+    "0.6% of Attack Damage Leeched as Life",
+    "0.6% of Attack Damage Leeched as Mana"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Indigo Oil",
+    "Black Oil"
+   ],
+   "notable": "Assured Strike",
+   "stats": [
+    "24% increased Melee Damage",
+    "+0.4 metres to Melee Strike Range while at least 5 Enemies are Nearby"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Opalescent Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Window of Opportunity",
+   "stats": [
+    "15% reduced Skill Effect Duration",
+    "Debuffs on you expire 15% faster"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Violet Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Redemption",
+   "stats": [
+    "Minions have 10% increased Attack Speed",
+    "Minions have 10% increased Cast Speed",
+    "Minions deal 20% increased Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Sepia Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Galvanic Hammer",
+   "stats": [
+    "30% increased Elemental Damage with Maces or Sceptres",
+    "10% increased Accuracy Rating with Maces or Sceptres",
+    "Damage with Weapons Penetrates 5% Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Amber Oil",
+    "Golden Oil"
+   ],
+   "notable": "Claws of the Falcon",
+   "stats": [
+    "+40% to Critical Strike Multiplier with Claws",
+    "15% increased Accuracy Rating with Claws"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Teal Oil",
+    "Silver Oil"
+   ],
+   "notable": "Devastating Devices",
+   "stats": [
+    "50% increased Critical Strike Chance with Mines",
+    "+25% to Critical Strike Multiplier with Mines",
+    "10% chance to gain a Power Charge when your Mine is Detonated targeting an Enemy"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Azure Oil",
+    "Violet Oil"
+   ],
+   "notable": "Forceful Skewering",
+   "stats": [
+    "15% chance to Impale Enemies on Hit with Attacks",
+    "10% increased Impale Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Verdant Oil",
+    "Golden Oil"
+   ],
+   "notable": "Brutal Blade",
+   "stats": [
+    "Sword Attacks deal 24% increased Damage with Hits and Ailments",
+    "+6% Chance to Block Attack Damage while Dual Wielding or holding a Shield",
+    "20% chance to gain a Frenzy Charge when you Block Attack Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Verdant Oil",
+    "Golden Oil"
+   ],
+   "notable": "Enduring Bond",
+   "stats": [
+    "20% increased Minion Duration",
+    "Minions deal 30% increased Damage if you've used a Minion Skill Recently",
+    "20% increased Skill Effect Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Opalescent Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "One with the River",
+   "stats": [
+    "30% increased Elemental Damage with Staves",
+    "Damage with Weapons Penetrates 5% Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Amber Oil",
+    "Golden Oil"
+   ],
+   "notable": "Swift Venoms",
+   "stats": [
+    "10% increased Attack Speed",
+    "+14% to Damage over Time Multiplier for Poison"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Sepia Oil",
+    "Golden Oil"
+   ],
+   "notable": "Atrophy",
+   "stats": [
+    "27% increased Chaos Damage",
+    "12% increased Skill Effect Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Opalescent Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Prism Weave",
+   "stats": [
+    "24% increased Elemental Damage with Wands",
+    "6% increased Attack Speed with Wands",
+    "Damage with Weapons Penetrates 5% Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Opalescent Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Avatar of the Hunt",
+   "stats": [
+    "30% increased Damage with Bows",
+    "6% increased Movement Speed",
+    "30% increased Damage Over Time with Bow Skills",
+    "+200 to Evasion Rating"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Azure Oil",
+    "Violet Oil"
+   ],
+   "notable": "Expeditious Munitions",
+   "stats": [
+    "12% increased Trap Throwing Speed",
+    "50% increased Trap Trigger Area of Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Teal Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Wandslinger",
+   "stats": [
+    "30% increased Damage while wielding a Wand",
+    "10% increased Attack Speed with Wands"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Verdant Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Escalation",
+   "stats": [
+    "10% increased Melee Damage for each second you've been affected by a Warcry Buff, up to a maximum of 60%"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Crimson Oil",
+    "Black Oil"
+   ],
+   "notable": "Storm Weaver",
+   "stats": [
+    "Enemies Shocked or Frozen by you take 5% increased Elemental Damage",
+    "25% increased Cold Damage",
+    "25% increased Lightning Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Indigo Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Awe and Terror",
+   "stats": [
+    "Enemies Killed near your Banner have 20% chance to Explode, dealing a tenth of their Life as Physical Damage",
+    "Banner Skills have 20% increased Area of Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Crimson Oil",
+    "Silver Oil"
+   ],
+   "notable": "Runesmith",
+   "stats": [
+    "12% increased Cast Speed with Brand Skills",
+    "Enemies take 5% increased Damage for each of your Brands Attached to them"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Opalescent Oil",
+    "Golden Oil"
+   ],
+   "notable": "Lust for Carnage",
+   "stats": [
+    "1.5% of Physical Attack Damage Leeched as Life",
+    "12% increased Attack Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Violet Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Hired Killer",
+   "stats": [
+    "7% increased maximum Life",
+    "Recover 2% of Life on Kill"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Violet Oil",
+    "Silver Oil"
+   ],
+   "notable": "Merciless Skewering",
+   "stats": [
+    "15% chance to Impale Enemies on Hit with Attacks",
+    "12% increased Impale Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Crimson Oil",
+    "Silver Oil"
+   ],
+   "notable": "Master Fletcher",
+   "stats": [
+    "Bow Attacks fire an additional Arrow"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Teal Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Invigorating Blaze",
+   "stats": [
+    "+10% to Fire Damage over Time Multiplier with Attack Skills",
+    "Recover 2% of Life when you Ignite a non-Ignited Enemy"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Violet Oil",
+    "Violet Oil"
+   ],
+   "notable": "Enigmatic Defence",
+   "stats": [
+    "20% increased Spell Damage while wielding a Staff",
+    "+8% Chance to Block Attack Damage while wielding a Staff",
+    "+8% Chance to Block Spell Damage while wielding a Staff"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Violet Oil",
+    "Silver Oil"
+   ],
+   "notable": "Primeval Force",
+   "stats": [
+    "25% increased Elemental Damage with Attack Skills",
+    "25% increased Elemental Damage during any Flask Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Violet Oil",
+    "Silver Oil"
+   ],
+   "notable": "Asylum",
+   "stats": [
+    "18% reduced Effect of Curses on you",
+    "+18% to Chaos Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Indigo Oil",
+    "Silver Oil"
+   ],
+   "notable": "Malicious Intent",
+   "stats": [
+    "+2 to Level of all Curse Skill Gems"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Violet Oil",
+    "Silver Oil"
+   ],
+   "notable": "Swagger",
+   "stats": [
+    "25% chance to gain a Frenzy Charge when you Block",
+    "+8% Chance to Block Attack Damage while Dual Wielding"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Opalescent Oil",
+    "Silver Oil"
+   ],
+   "notable": "Herbalism",
+   "stats": [
+    "10% increased maximum Life",
+    "30% increased Flask Recovery rate"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Azure Oil",
+    "Silver Oil"
+   ],
+   "notable": "Bloodletting",
+   "stats": [
+    "10% chance to Aggravate Bleeding on targets you Hit with Attacks",
+    "+15% to Damage over Time Multiplier for Bleeding"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Violet Oil",
+    "Silver Oil"
+   ],
+   "notable": "King of the Hill",
+   "stats": [
+    "100% increased Critical Strike Chance with Bows"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Indigo Oil",
+    "Golden Oil"
+   ],
+   "notable": "Shining Justice",
+   "stats": [
+    "Consecrated Ground you create grants 30% increased Accuracy Rating to you and Allies",
+    "20% increased Effect of Consecrated Ground you create"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Violet Oil",
+    "Silver Oil"
+   ],
+   "notable": "Lethality",
+   "stats": [
+    "Projectile Attack Skills have 50% increased Critical Strike Chance",
+    "Projectile Attack Skills have +30% to Critical Strike Multiplier"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Azure Oil",
+    "Silver Oil"
+   ],
+   "notable": "Gladiator's Perseverance",
+   "stats": [
+    "1% of Physical Attack Damage Leeched as Life",
+    "40% increased Attack Damage while Leeching",
+    "10% increased Attack Speed when on Full Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Clear Oil",
+    "Silver Oil"
+   ],
+   "notable": "Arcing Blows",
+   "stats": [
+    "30% increased Lightning Damage with Attack Skills",
+    "Damage with Weapons Penetrates 8% Lightning Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Violet Oil",
+    "Violet Oil"
+   ],
+   "notable": "Arcane Conservation",
+   "stats": [
+    "10% increased Cast Speed",
+    "20% increased Mana Cost Efficiency of Spells",
+    "3% increased Intelligence"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Indigo Oil",
+    "Violet Oil"
+   ],
+   "notable": "Surge of Vigour",
+   "stats": [
+    "Every 4 seconds, Regenerate 15% of Life over one second"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Amber Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Bladedancer",
+   "stats": [
+    "Sword Attacks deal 30% increased Damage with Hits and Ailments",
+    "+0.3 metres to Melee Strike Range with Swords"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Indigo Oil",
+    "Violet Oil"
+   ],
+   "notable": "Perfected Formula",
+   "stats": [
+    "Tinctures applied to you have 10% reduced Mana Burn rate",
+    "15% chance for Tinctures to not inflict Mana Burn"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Sepia Oil",
+    "Amber Oil"
+   ],
+   "notable": "Flow of Battle",
+   "stats": [
+    "Gain 5 Rage on Hit with Retaliation Skills",
+    "Retaliation Skills deal 30% increased Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Indigo Oil",
+    "Silver Oil"
+   ],
+   "notable": "Concussive Force",
+   "stats": [
+    "Ignites from Stunning Melee Hits deal 20% more Damage",
+    "Hits Stun as though dealing 50% more Melee Fire Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Sepia Oil",
+    "Azure Oil"
+   ],
+   "notable": "Instinct",
+   "stats": [
+    "+12% chance to Suppress Spell Damage",
+    "Recover 50 Energy Shield when you Suppress Spell Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Black Oil",
+    "Black Oil",
+    "Silver Oil"
+   ],
+   "notable": "Stamina",
+   "stats": [
+    "+1 to Maximum Endurance Charges"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Black Oil",
+    "Black Oil"
+   ],
+   "notable": "Last Rites",
+   "stats": [
+    "Enemies Cursed by you have 50% reduced Life Regeneration Rate",
+    "Enemies you Curse cannot Recharge Energy Shield",
+    "Cursed Enemies you Kill are destroyed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Azure Oil",
+    "Silver Oil"
+   ],
+   "notable": "Forces of Nature",
+   "stats": [
+    "Attack Damage Penetrates 10% of Enemy Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Azure Oil",
+    "Silver Oil"
+   ],
+   "notable": "Blade of Cunning",
+   "stats": [
+    "45% increased Critical Strike Chance with Swords",
+    "+15% to Critical Strike Multiplier with Swords",
+    "15% increased Accuracy Rating with Swords"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Teal Oil",
+    "Violet Oil"
+   ],
+   "notable": "Efficient Explosives",
+   "stats": [
+    "30% increased Mana Reservation Efficiency of Skills that throw Mines",
+    "Mines have a 15% chance to be Detonated an Additional Time"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Teal Oil",
+    "Silver Oil"
+   ],
+   "notable": "Perfectionist",
+   "stats": [
+    "30% chance to Avoid being Stunned",
+    "50% increased Stun and Block Recovery",
+    "5% increased Movement Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Violet Oil",
+    "Golden Oil"
+   ],
+   "notable": "Constitution",
+   "stats": [
+    "10% increased maximum Life",
+    "+20 to maximum Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Golden Oil",
+    "Golden Oil"
+   ],
+   "notable": "Leader of the Pack",
+   "stats": [
+    "20% increased Area of Effect of Aura Skills",
+    "12% increased Reservation Efficiency of Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Amber Oil",
+    "Silver Oil"
+   ],
+   "notable": "Arcane Will",
+   "stats": [
+    "Regenerate 5 Mana per second",
+    "30% increased maximum Mana",
+    "+10 to Intelligence"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Verdant Oil",
+    "Silver Oil"
+   ],
+   "notable": "Hunter's Gambit",
+   "stats": [
+    "25% increased Damage Over Time with Bow Skills",
+    "10% increased Skill Effect Duration",
+    "+10% to Chaos Damage over Time Multiplier"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Indigo Oil",
+    "Golden Oil"
+   ],
+   "notable": "Steeped in the Profane",
+   "stats": [
+    "10% increased Effect of your Curses",
+    "15% reduced Effect of Curses on you"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Crimson Oil",
+    "Black Oil"
+   ],
+   "notable": "Dervish",
+   "stats": [
+    "+3% Chance to Block Attack Damage while Dual Wielding",
+    "Attack Skills deal 24% increased Damage while Dual Wielding",
+    "6% increased Attack Speed while Dual Wielding"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Amber Oil",
+    "Black Oil"
+   ],
+   "notable": "Exceptional Performance",
+   "stats": [
+    "25% increased Skill Effect Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Sepia Oil",
+    "Silver Oil"
+   ],
+   "notable": "Blade Master",
+   "stats": [
+    "20% increased Physical Damage with Swords",
+    "8% increased Attack Speed with Swords",
+    "+200 to Accuracy Rating with Swords",
+    "Sword Attacks deal 20% increased Damage with Ailments"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Indigo Oil",
+    "Violet Oil"
+   ],
+   "notable": "Circle of Life",
+   "stats": [
+    "12% of Damage taken Recouped as Life",
+    "Gain 10 Life per Enemy Hit with Attacks"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Crimson Oil",
+    "Black Oil"
+   ],
+   "notable": "Essence Extraction",
+   "stats": [
+    "15% increased Mana Recovery Rate during Effect of any Mana Flask",
+    "25% increased Flask Charges gained"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Amber Oil",
+    "Silver Oil"
+   ],
+   "notable": "Destructive Apparatus",
+   "stats": [
+    "12% increased Mine Throwing Speed",
+    "60% increased Mine Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Indigo Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Trial of the Faith",
+   "stats": [
+    "50% increased Stun and Block Recovery",
+    "Regenerate 5% of Life over 1 second when Stunned",
+    "Regenerate 5% of Energy Shield over 1 second when Stunned"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Opalescent Oil",
+    "Silver Oil"
+   ],
+   "notable": "Hearty",
+   "stats": [
+    "Regenerate 1.8% of Life per second",
+    "15% increased Life Regeneration rate"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Teal Oil",
+    "Teal Oil"
+   ],
+   "notable": "Saboteur",
+   "stats": [
+    "30% increased Trap Damage",
+    "30% increased Mine Damage",
+    "Can have up to 2 additional Traps placed at a time",
+    "Can have up to 2 additional Remote Mines placed at a time"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Verdant Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Blast Waves",
+   "stats": [
+    "Skills used by Mines deal 30% increased Area Damage if you Detonated a Mine Recently",
+    "Skills used by Mines have 15% increased Area of Effect if you Detonated a Mine Recently"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Clear Oil",
+    "Azure Oil"
+   ],
+   "notable": "Cloth and Chain",
+   "stats": [
+    "24% increased Evasion Rating and Armour",
+    "+12% to all Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Opalescent Oil",
+    "Golden Oil"
+   ],
+   "notable": "Mana Flows",
+   "stats": [
+    "16% increased maximum Mana",
+    "30% increased Mana Regeneration Rate",
+    "+20 to Intelligence"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Clear Oil",
+    "Indigo Oil"
+   ],
+   "notable": "As The Thunder",
+   "stats": [
+    "20% increased Warcry Buff Effect",
+    "25% increased Warcry Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Violet Oil",
+    "Violet Oil"
+   ],
+   "notable": "Pain Forger",
+   "stats": [
+    "10% chance to gain a Power Charge when you Stun with Melee Damage",
+    "60% increased Critical Strike Chance with Maces or Sceptres",
+    "10% reduced Enemy Stun Threshold with Maces or Sceptres"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Indigo Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Relentless Pursuit",
+   "stats": [
+    "10% increased Attack Speed if you've cast a Mark Spell Recently",
+    "10% increased Movement Speed if you've cast a Mark Spell Recently"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Black Oil",
+    "Black Oil"
+   ],
+   "notable": "Gravepact",
+   "stats": [
+    "Minions have 8% chance to deal Double Damage",
+    "+7% to Chaos Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Teal Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Wrecking Ball",
+   "stats": [
+    "Attacks with Two Handed Melee Weapons deal 25% increased Damage with Hits and Ailments",
+    "10% increased Attack Speed with Two Handed Melee Weapons",
+    "40% increased Stun Duration with Two Handed Melee Weapons on Enemies"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Sepia Oil",
+    "Sepia Oil"
+   ],
+   "notable": "Practised Reapplication",
+   "stats": [
+    "25% increased Tincture Cooldown Recovery Rate"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Clear Oil",
+    "Teal Oil"
+   ],
+   "notable": "Feline Swiftness",
+   "stats": [
+    "+10% Chance to Block Attack Damage while Dual Wielding",
+    "8% increased Movement Speed while Dual Wielding"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Clear Oil",
+    "Clear Oil"
+   ],
+   "notable": "Indiscriminate Revenge",
+   "stats": [
+    "Retaliation Skills have 30% increased Area of Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Crimson Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Dire Torment",
+   "stats": [
+    "40% increased Critical Strike Chance",
+    "+25% to Damage over Time Multiplier for Ailments from Critical Strikes"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Azure Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Admonisher",
+   "stats": [
+    "50% increased Warcry Speed",
+    "15% increased Damage for each time you've Warcried Recently"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Azure Oil",
+    "Black Oil"
+   ],
+   "notable": "Safeguard",
+   "stats": [
+    "+10% chance to Block Spell Damage while holding a Staff or Shield",
+    "Recover 50 Energy Shield when you Block Spell Damage",
+    "+3% to maximum Chance to Block Spell Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Sepia Oil",
+    "Black Oil"
+   ],
+   "notable": "Lightning Walker",
+   "stats": [
+    "25% increased Lightning Damage",
+    "+15% to Lightning Resistance",
+    "5% increased Cast Speed with Lightning Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Crimson Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Longshot",
+   "stats": [
+    "Projectiles gain Damage as they travel farther, dealing up",
+    "to 60% increased Damage with Hits to targets",
+    "30% increased Projectile Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Verdant Oil",
+    "Verdant Oil"
+   ],
+   "notable": "Aspect of the Eagle",
+   "stats": [
+    "20% increased Damage with Bows",
+    "20% increased Damage Over Time with Bow Skills",
+    "6% increased Attack Speed with Bows",
+    "10% increased Accuracy Rating with Bows"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Crimson Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Harrier",
+   "stats": [
+    "5% increased Movement Speed",
+    "8% increased Attack Speed",
+    "6% increased Cast Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Indigo Oil",
+    "Silver Oil"
+   ],
+   "notable": "Marked for Death",
+   "stats": [
+    "Culling Strike against Marked Enemy"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Teal Oil",
+    "Violet Oil"
+   ],
+   "notable": "Vampirism",
+   "stats": [
+    "Recover 3% of Life on Kill",
+    "12% of Damage taken Recouped as Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Black Oil",
+    "Golden Oil"
+   ],
+   "notable": "Season of Ice",
+   "stats": [
+    "+12% to Cold Damage over Time Multiplier",
+    "20% increased Effect of Chill"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Black Oil",
+    "Black Oil"
+   ],
+   "notable": "Magmatic Strikes",
+   "stats": [
+    "Every 10 seconds, gain 30% of Physical Damage",
+    "as Extra Fire Damage for 4 seconds"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Verdant Oil",
+    "Teal Oil"
+   ],
+   "notable": "Decay Ward",
+   "stats": [
+    "Minions have +18% Chance to Block Attack Damage",
+    "Minions have +18% Chance to Block Spell Damage",
+    "Minions Recover 2% of their Life when they Block"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Crimson Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Adjacent Animosity",
+   "stats": [
+    "10% reduced Projectile Speed",
+    "Projectiles deal 40% increased Damage with Hits to targets at the start",
+    "of their movement, reducing to 0% as they travel farther"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Crimson Oil",
+    "Opalescent Oil",
+    "Silver Oil"
+   ],
+   "notable": "Inexorable",
+   "stats": [
+    "25% chance to gain an Endurance Charge when you are Hit",
+    "50% increased Armour while stationary"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Violet Oil",
+    "Golden Oil"
+   ],
+   "notable": "Breath of Lightning",
+   "stats": [
+    "30% increased Lightning Damage",
+    "50% increased Effect of Lightning Ailments"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Opalescent Oil",
+    "Silver Oil"
+   ],
+   "notable": "Overcharged",
+   "stats": [
+    "8% chance to gain a Power, Frenzy or Endurance Charge on Kill"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Amber Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Fleetfoot",
+   "stats": [
+    "30% increased Evasion Rating",
+    "30% increased Cooldown Recovery Rate of Movement Skills",
+    "5% increased Movement Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Teal Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Utmost Swiftness",
+   "stats": [
+    "+40 to Dexterity",
+    "8% increased Dexterity"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Teal Oil",
+    "Silver Oil"
+   ],
+   "notable": "Holy Fire",
+   "stats": [
+    "+12% to Fire Damage over Time Multiplier",
+    "+24% to Fire Resistance"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Sepia Oil",
+    "Teal Oil"
+   ],
+   "notable": "Righteous Decree",
+   "stats": [
+    "22% increased maximum Mana",
+    "12% increased Mana Cost Efficiency"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Indigo Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Righteous Fury",
+   "stats": [
+    "40% increased Melee Damage with Hits at Close Range",
+    "10% chance to create Consecrated Ground on Melee Kill, lasting 4 seconds"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Teal Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Nature's Concoction",
+   "stats": [
+    "Flasks adjacent to active Tinctures gain 2 charges when you Hit an",
+    "Enemy with a Melee Weapon, no more than once every second"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Verdant Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Titanic Impacts",
+   "stats": [
+    "+45% to Critical Strike Multiplier with Two Handed Melee Weapons"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Amber Oil",
+    "Teal Oil"
+   ],
+   "notable": "Thrill Killer",
+   "stats": [
+    "16% increased maximum Mana",
+    "Recover 2% of Mana on Kill"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Indigo Oil",
+    "Black Oil"
+   ],
+   "notable": "Conjured Barrier",
+   "stats": [
+    "30% chance to Ignore Stuns while Casting",
+    "50% increased Stun and Block Recovery",
+    "30% increased Mana Regeneration Rate while stationary"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Violet Oil",
+    "Silver Oil"
+   ],
+   "notable": "Fatal Toxins",
+   "stats": [
+    "30% increased Damage with Poison",
+    "+10% to Chaos Resistance",
+    "+10% to Damage over Time Multiplier for Poison"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Opalescent Oil",
+    "Golden Oil",
+    "Golden Oil"
+   ],
+   "notable": "Charisma",
+   "stats": [
+    "16% increased Mana Reservation Efficiency of Skills",
+    "6% increased effect of Non-Curse Auras from your Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Azure Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Fearsome Force",
+   "stats": [
+    "Minions have 60% increased Critical Strike Chance",
+    "Minions have +20% to Critical Strike Multiplier"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Azure Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Mysticism",
+   "stats": [
+    "6% increased Cast Speed while Dual Wielding",
+    "40% increased Mana Regeneration if you've used a Movement Skill Recently",
+    "20% increased Spell Damage while Dual Wielding"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Violet Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Throatseeker",
+   "stats": [
+    "+30% to Critical Strike Multiplier"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Violet Oil",
+    "Silver Oil",
+    "Golden Oil"
+   ],
+   "notable": "Heart of the Warrior",
+   "stats": [
+    "+10 to Strength",
+    "+20 to maximum Life",
+    "10% increased maximum Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Clear Oil",
+    "Sepia Oil"
+   ],
+   "notable": "Cruel Retort",
+   "stats": [
+    "Every fourth Retaliation Skill you use always Critically Strikes",
+    "Retaliation Skills have 20% increased Speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Violet Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Melding",
+   "stats": [
+    "7% increased maximum Life",
+    "Gain 3% of Maximum Life as Extra Maximum Energy Shield"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Teal Oil",
+    "Azure Oil"
+   ],
+   "notable": "Fangs of the Viper",
+   "stats": [
+    "+20 to Dexterity",
+    "5% increased Movement Speed",
+    "20% increased Physical Damage",
+    "20% increased Chaos Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Violet Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Blade Barrier",
+   "stats": [
+    "+10% Chance to Block Attack Damage while Dual Wielding",
+    "Attack Skills deal 25% increased Damage while Dual Wielding",
+    "50% increased Block Recovery"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Azure Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Amplify",
+   "stats": [
+    "10% increased Area of Effect",
+    "20% increased Area Damage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Teal Oil",
+    "Violet Oil"
+   ],
+   "notable": "Elder Power",
+   "stats": [
+    "10% increased Wand Damage per Power Charge",
+    "10% chance to gain a Power Charge on Kill"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Amber Oil",
+    "Violet Oil"
+   ],
+   "notable": "Weapon Artistry",
+   "stats": [
+    "+4% Chance to Block Attack Damage while Dual Wielding or holding a Shield",
+    "8% increased Attack Speed",
+    "+0.2 metres to Melee Strike Range"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Indigo Oil",
+    "Golden Oil"
+   ],
+   "notable": "Glory of Command",
+   "stats": [
+    "15% increased Area of Effect for Attacks while you have at least 1 nearby Ally",
+    "40% increased Accuracy Rating while you have at least 1 nearby Ally"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Crimson Oil",
+    "Black Oil"
+   ],
+   "notable": "Field Medicine",
+   "stats": [
+    "30% increased Life Recovery from Flasks",
+    "Life Flasks gain a Charge when you hit an Enemy, no more than once each second"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Sepia Oil",
+    "Sepia Oil"
+   ],
+   "notable": "Prepared Response",
+   "stats": [
+    "25% chance when you use a Retaliation Skill for a different Retaliation Skill to become Usable",
+    "Retaliation Skills become Usable for 30% longer"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Azure Oil",
+    "Opalescent Oil",
+    "Silver Oil"
+   ],
+   "notable": "Blood Siphon",
+   "stats": [
+    "10% increased maximum Life",
+    "+20 to Strength",
+    "Gain 10 Life per Enemy Killed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Black Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Skull Cracking",
+   "stats": [
+    "36% increased Physical Damage with Maces or Sceptres",
+    "12% reduced Enemy Stun Threshold with Maces or Sceptres",
+    "Mace or Sceptre Attacks deal 36% increased Damage with Ailments"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Teal Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Juggernaut",
+   "stats": [
+    "8% increased maximum Life",
+    "24% increased Armour"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Violet Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Frost Walker",
+   "stats": [
+    "25% increased Cold Damage",
+    "+15% to Cold Resistance",
+    "5% increased Cast Speed with Cold Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Black Oil",
+    "Silver Oil"
+   ],
+   "notable": "Cruel Preparation",
+   "stats": [
+    "10% increased maximum Life",
+    "+5% to all Elemental Resistances"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Verdant Oil",
+    "Azure Oil"
+   ],
+   "notable": "Martial Experience",
+   "stats": [
+    "30% increased Physical Damage with Two Handed Melee Weapons",
+    "Attacks with Two Handed Melee Weapons deal 30% increased Damage with Ailments",
+    "100% increased total Recovery per second from Life Leech",
+    "Hits have 30% chance to ignore Enemy Physical Damage Reduction"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Black Oil",
+    "Silver Oil"
+   ],
+   "notable": "Profane Chemistry",
+   "stats": [
+    "7% increased maximum Life",
+    "30% increased Life Recovery from Flasks",
+    "Life Flasks gain 1 Charge every 3 seconds"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Violet Oil",
+    "Black Oil"
+   ],
+   "notable": "Brand Equity",
+   "stats": [
+    "Brand Skills have 20% increased Duration",
+    "Brand Recall has 20% increased Cooldown Recovery Rate",
+    "You can Cast 2 additional Brands"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Amber Oil",
+    "Opalescent Oil"
+   ],
+   "notable": "Brinkmanship",
+   "stats": [
+    "Melee Skills have 20% increased Area of Effect"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Sepia Oil",
+    "Black Oil"
+   ],
+   "notable": "Testudo",
+   "stats": [
+    "+10% Chance to Block Attack Damage while holding a Shield",
+    "60% increased Block Recovery",
+    "Recover 30 Life when you Block"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Amber Oil",
+    "Azure Oil"
+   ],
+   "notable": "Overprepared",
+   "stats": [
+    "Skills which Throw Traps have +1 Cooldown Use"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Teal Oil",
+    "Indigo Oil"
+   ],
+   "notable": "Inspiring Bond",
+   "stats": [
+    "Link Skills have 20% increased Buff Effect if you have Linked to a target Recently",
+    "10% chance for Energy Shield Recharge to start when you Link to a target"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Sepia Oil",
+    "Azure Oil"
+   ],
+   "notable": "Dynamo",
+   "stats": [
+    "18% increased maximum Mana",
+    "Guard Skills have 40% increased Duration"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Amber Oil",
+    "Violet Oil"
+   ],
+   "notable": "Shamanistic Fury",
+   "stats": [
+    "25% increased Totem Damage",
+    "25% increased Totem Placement speed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Verdant Oil",
+    "Verdant Oil"
+   ],
+   "notable": "Fusillade",
+   "stats": [
+    "15% increased Attack Speed with Wands",
+    "30% increased Accuracy Rating with Wands"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Amber Oil",
+    "Amber Oil"
+   ],
+   "notable": "Battle Trance",
+   "stats": [
+    "+10 to Maximum Rage"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Indigo Oil",
+    "Black Oil"
+   ],
+   "notable": "Infused Flesh",
+   "stats": [
+    "18% of Damage taken Recouped as Life"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Indigo Oil",
+    "Black Oil"
+   ],
+   "notable": "Forethought",
+   "stats": [
+    "30% increased maximum Mana",
+    "10% increased Mana Cost of Skills"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Teal Oil",
+    "Golden Oil"
+   ],
+   "notable": "Growth and Decay",
+   "stats": [
+    "Regenerate 1% of Life per second",
+    "+12% to Damage over Time Multiplier"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Azure Oil",
+    "Black Oil"
+   ],
+   "notable": "Twin Terrors",
+   "stats": [
+    "100% increased Attack Critical Strike Chance while Dual Wielding"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Indigo Oil",
+    "Indigo Oil",
+    "Black Oil"
+   ],
+   "notable": "Undertaker",
+   "stats": [
+    "30% increased Damage if you have Consumed a corpse Recently",
+    "Regenerate 2% of Life per second if you've Consumed a corpse Recently",
+    "Desecrate and Unearth have +2 to Maximum number of corpses allowed"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Silver Oil",
+    "Silver Oil"
+   ],
+   "notable": "Arcane Sanctuary",
+   "stats": [
+    "25% increased Spell Damage while holding a Shield",
+    "25% reduced Elemental Ailment Duration on you while holding a Shield",
+    "+8% Chance to Block Spell Damage while holding a Shield"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Violet Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Static Blows",
+   "stats": [
+    "30% increased Damage if you have Shocked an Enemy Recently",
+    "30% increased Effect of Lightning Ailments",
+    "50% increased Duration of Lightning Ailments"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Crimson Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Heartseeker",
+   "stats": [
+    "+30% to Critical Strike Multiplier"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Amber Oil",
+    "Indigo Oil",
+    "Indigo Oil"
+   ],
+   "notable": "High Voltage",
+   "stats": [
+    "100% increased Critical Strike Chance against Shocked Enemies"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Verdant Oil",
+    "Indigo Oil",
+    "Crimson Oil"
+   ],
+   "notable": "Glacial Cage",
+   "stats": [
+    "Enemies permanently take 1% increased Damage for each second they've ever been Chilled by you, up to a maximum of 10%"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Sepia Oil",
+    "Sepia Oil",
+    "Violet Oil"
+   ],
+   "notable": "Potent Connections",
+   "stats": [
+    "10% increased Movement Speed while you have at least two Linked targets",
+    "25% increased Defences while you have at least four Linked targets"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Clear Oil",
+    "Sepia Oil",
+    "Verdant Oil"
+   ],
+   "notable": "Roaring Challenge",
+   "stats": [
+    "25% increased total Power counted by Warcries"
+   ]
+  },
+  {
+   "category": "notable",
+   "oils": [
+    "Teal Oil",
+    "Indigo Oil",
+    "Violet Oil"
+   ],
+   "notable": "Burning Brutality",
+   "stats": [
+    "+12% to Fire Damage over Time Multiplier with Attack Skills",
+    "6% increased Attack Speed"
+   ]
+  }
+ ]
+}

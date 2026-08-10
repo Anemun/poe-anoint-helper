@@ -1,0 +1,212 @@
+:root {
+  --bg: #14161b;
+  --bg-panel: #1b1e25;
+  --bg-raised: #232731;
+  --line: #2f3441;
+  --text: #e6e8ee;
+  --text-dim: #9aa1b1;
+  --accent: #d8b45a;
+  --accent-soft: rgba(216, 180, 90, 0.14);
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 20px 64px;
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.5 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+main, .page-head, .page-foot { max-width: 1080px; margin: 0 auto; }
+
+.page-head { padding: 40px 0 24px; }
+.page-head h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  color: var(--accent);
+}
+.tagline { margin: 6px 0 0; color: var(--text-dim); }
+
+.panel {
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.panel-head h2 { margin: 0; font-size: 17px; font-weight: 600; }
+
+.count { color: var(--text-dim); font-weight: 400; }
+
+.panel-actions { display: flex; gap: 16px; }
+.link-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--text-dim);
+  font: inherit;
+  cursor: pointer;
+  border-bottom: 1px dashed currentColor;
+}
+.link-btn:hover { color: var(--accent); }
+
+.search {
+  flex: 1 1 240px;
+  max-width: 320px;
+  padding: 8px 12px;
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--text);
+  font: inherit;
+}
+.search:focus { outline: none; border-color: var(--accent); }
+
+/* --- oils ------------------------------------------------------------ */
+.oils {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.oil {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  color: var(--text-dim);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color .12s, background .12s, color .12s;
+}
+.oil:hover { border-color: #454c5e; }
+.oil[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.oil-icon {
+  flex: none;
+  width: 24px;
+  height: 24px;
+}
+.oil-icon.sm { width: 18px; height: 18px; }
+
+/* Stands in for an icon the build could not fetch. */
+.dot {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, .45);
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, .35);
+}
+.dot.sm { width: 12px; height: 12px; }
+
+.hint { margin: 14px 0 0; color: var(--text-dim); font-size: 13px; }
+
+/* --- results --------------------------------------------------------- */
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px;
+}
+.card.special { border-color: rgba(216, 180, 90, .45); }
+
+.card-title {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.badge {
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  color: var(--text-dim);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 1px 7px;
+}
+
+.card-oils {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin: 10px 0;
+  font-size: 13px;
+  color: var(--text-dim);
+}
+.card-oils span { display: inline-flex; align-items: center; gap: 6px; }
+
+.stats { margin: 0; padding: 0; list-style: none; font-size: 14px; }
+.stats li { padding: 1px 0; }
+
+.empty {
+  grid-column: 1 / -1;
+  padding: 28px 0;
+  text-align: center;
+  color: var(--text-dim);
+}
+
+/* --- footer ---------------------------------------------------------- */
+.page-foot {
+  padding-top: 8px;
+  color: var(--text-dim);
+  font-size: 13px;
+}
+.foot-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  justify-content: space-between;
+}
+/* The licence and fan-content notice: has to be readable, does not have to
+   compete with the data for attention. */
+.disclaimer {
+  margin: 10px 0 0;
+  max-width: 70ch;
+  font-size: 12px;
+  line-height: 1.5;
+  opacity: 0.75;
+}
+.page-foot a { color: var(--text-dim); }
+.page-foot a:hover { color: var(--accent); }
+
+@media (max-width: 560px) {
+  body { padding: 0 12px 40px; }
+  .page-head { padding-top: 28px; }
+  .panel { padding: 14px; }
+  .search { max-width: none; }
+  .oils { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; }
+  .oil { padding: 8px 10px; }
+}

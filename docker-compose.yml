@@ -1,0 +1,32 @@
+# A local, self-contained copy of the site: the API keeps its own SQLite cache
+# of the wiki and re-scrapes on a schedule, nginx serves the page in front of it.
+#
+# The published site uses none of this. GitHub Pages serves docs/ as committed,
+# and the data is refreshed by a commit rather than by a running server.
+#
+#   docker compose up --build      # then open http://localhost:8080
+services:
+  api:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    restart: unless-stopped
+    environment:
+      # How old the cached wiki data may get before it is re-scraped.
+      REFRESH_INTERVAL_HOURS: "24"
+      # Put your own contact in the header the wiki sees.
+      # WIKI_USER_AGENT: "my-fork/1.0 (+https://example.invalid)"
+    volumes:
+      - ./data:/data
+    expose:
+      - "8000"
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "${WEB_PORT:-8080}:80"

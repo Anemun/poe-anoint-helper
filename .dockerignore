@@ -1,0 +1,18 @@
+# Both images build from the repository root, so one list covers them.
+.git/
+.gitignore
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.db-wal
+*.db-shm
+
+# The API container's SQLite cache lives in a bind mount, never in the image.
+/data/
+
+README.md
+LICENSE
+docker-compose.yml
+scripts/
+server/tests/

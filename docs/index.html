@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE Anointment Helper — amulet anointment lookup</title>
+<meta name="description" content="Tick the oils you own and see which amulet anointments you can craft.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>🧪</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="page-head">
+  <h1>Anointment Helper</h1>
+  <p class="tagline">Tick the oils you own — see the amulet anointments you can craft.</p>
+</header>
+
+<main>
+  <section class="panel" aria-labelledby="oils-title">
+    <div class="panel-head">
+      <h2 id="oils-title">Your oils</h2>
+      <div class="panel-actions">
+        <button type="button" id="select-all" class="link-btn">Select all</button>
+        <!-- "Deselect", not "Clear": there is an oil called Clear Oil. -->
+        <button type="button" id="clear-all" class="link-btn">Deselect all</button>
+      </div>
+    </div>
+    <div id="oils" class="oils" role="group" aria-label="List of oils"></div>
+    <p class="hint">A combination may call for two or three of the same oil — you are assumed to have as many as it takes.</p>
+  </section>
+
+  <section class="panel" aria-labelledby="results-title">
+    <div class="panel-head">
+      <h2 id="results-title">Available anointments <span id="count" class="count"></span></h2>
+      <input type="search" id="search" class="search" placeholder="Search by notable or stat" aria-label="Search by notable or stat">
+    </div>
+    <div id="results" class="results" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer class="page-foot">
+  <div class="foot-row">
+    <span id="updated"></span>
+    <a href="https://www.poewiki.net/wiki/List_of_passive_skill_anointments" target="_blank" rel="noopener">Data source: poewiki.net</a>
+  </div>
+  <p class="disclaimer">
+    Anointment data from the <a href="https://www.poewiki.net" target="_blank" rel="noopener">Path of Exile Wiki</a>,
+    used under <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank" rel="noopener">CC BY-NC-SA 3.0</a>.
+    Unofficial fan content, not affiliated with or endorsed by Grinding Gear Games.
+    Path of Exile and all related assets are property of Grinding Gear Games.
+  </p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

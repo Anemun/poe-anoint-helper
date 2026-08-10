@@ -1,0 +1,12 @@
+.vscode
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.db-wal
+*.db-shm
+
+# Bind mount for the self-hosted API container's SQLite cache. Anchored, so it
+# cannot swallow docs/data/ — that directory is the published site data and has
+# to stay committed.
+/data/
