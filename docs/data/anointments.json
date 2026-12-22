@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-08-10T18:49:36+00:00",
+ "updated_at": "2026-12-22T20:33:23+00:00",
  "source": "https://www.poewiki.net/wiki/List_of_passive_skill_anointments",
  "oils": [
   {
@@ -1452,7 +1452,7 @@
    ],
    "notable": "Searing Heat",
    "stats": [
-    "Ignites you inflict deal Damage 15% faster"
+    "Ignites you inflict deal Damage 15% Faster"
    ]
   },
   {
@@ -2169,7 +2169,7 @@
    ],
    "notable": "Deadly Draw",
    "stats": [
-    "Damaging Ailments deal damage 10% faster",
+    "Damaging Ailments deal damage 10% Faster",
     "30% increased Damage Over Time with Bow Skills"
    ]
   },
@@ -2208,7 +2208,7 @@
    ],
    "notable": "Dirty Techniques",
    "stats": [
-    "Damaging Ailments deal damage 15% faster"
+    "Damaging Ailments deal damage 15% Faster"
    ]
   },
   {
@@ -4187,7 +4187,7 @@
    "notable": "Surveillance",
    "stats": [
     "Attacks used by Totems have 8% increased Attack Speed",
-    "Each Totem applies 1% increased Damage taken to Enemies near it",
+    "Each Totem applies 1% increased Damage taken to Enemies within 3 metres",
     "Attack Skills have +1 to maximum number of Summoned Ballista Totems"
    ]
   },
@@ -4240,7 +4240,7 @@
    ],
    "notable": "Savage Wounds",
    "stats": [
-    "Bleeding you inflict deals Damage 15% faster"
+    "Bleeding you inflict deals Damage 15% Faster"
    ]
   },
   {
@@ -4333,7 +4333,7 @@
    ],
    "notable": "Settling Ash",
    "stats": [
-    "Nearby Enemies are Covered in Ash if you haven't moved in the past 2 seconds"
+    "Enemies within 6 metres are Covered in Ash if you haven't moved in the past 2 seconds"
    ]
   },
   {
@@ -4414,7 +4414,7 @@
    "notable": "Assured Strike",
    "stats": [
     "24% increased Melee Damage",
-    "+0.4 metres to Melee Strike Range while at least 5 Enemies are Nearby"
+    "+0.4 metres to Melee Strike Range while at least 5 Enemies within 6 metres"
    ]
   },
   {
@@ -5911,8 +5911,8 @@
    ],
    "notable": "Glory of Command",
    "stats": [
-    "15% increased Area of Effect for Attacks while you have at least 1 nearby Ally",
-    "40% increased Accuracy Rating while you have at least 1 nearby Ally"
+    "15% increased Area of Effect for Attacks while you have an Ally within 6 metres",
+    "40% increased Accuracy Rating while you have an Ally within 6 metres"
    ]
   },
   {
